@@ -988,6 +988,10 @@
                 {
                     "name": "Black",
                     "hex": "000000"
+                },
+                {
+                    "name": "Gray",
+                    "hex": "CDCECA"
                 }
             ]
         },
@@ -1180,6 +1184,38 @@
                 {
                     "name": "Black",
                     "hex": "000000"
+                },
+                {
+                    "name": "Hot Pink",
+                    "hex": "F277C6"
+                },
+                {
+                    "name": "Sunflower Yellow",
+                    "hex": "FFB81C"
+                },
+                {
+                    "name": "Bright Green",
+                    "hex": "97D700"
+                },
+                {
+                    "name": "Navy Blue",
+                    "hex": "0086D6"
+                },
+                {
+                    "name": "Reflex Blue",
+                    "hex": "001489"
+                },
+                {
+                    "name": "Dark Beige",
+                    "hex": "DBC8B6"
+                },
+                {
+                    "name": "Misty Blue",
+                    "hex": "688197"
+                },
+                {
+                    "name": "Pine Green",
+                    "hex": "034638"
                 }
             ]
         },
@@ -1851,6 +1887,22 @@
                 {
                     "name": "Black",
                     "hex": "000000"
+                },
+                {
+                    "name": "Grape Jelly",
+                    "hex": "D6ABFF"
+                },
+                {
+                    "name": "Crystal Blue",
+                    "hex": "7EB4E1"
+                },
+                {
+                    "name": "Cocoa Brown",
+                    "hex": "5C4738"
+                },
+                {
+                    "name": "Quicksilver",
+                    "hex": "9EA2A2"
                 }
             ]
         },
@@ -1877,6 +1929,18 @@
                 {
                     "name": "Light Cyan",
                     "hex": "C3E2D6"
+                },
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Rose Beige (Flesh)",
+                    "hex": "F3CFB2"
+                },
+                {
+                    "name": "Lime Green",
+                    "hex": "CDEA80"
                 }
             ]
         },
