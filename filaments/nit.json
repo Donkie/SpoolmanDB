@@ -51,8 +51,7 @@
         },
         {
           "name": "Кирпичный",
-          "hex": "A84A32",
-          "article_number": "0194"
+          "hex": "A84A32"
         },
         {
           "name": "Оранжевый",
@@ -116,23 +115,19 @@
         },
         {
           "name": "Слоновая кость",
-          "hex": "F5EFE0",
-          "article_number": "0193"
+          "hex": "F5EFE0"
         },
         {
           "name": "Коричневый",
-          "hex": "6B4226",
-          "article_number": "0136"
+          "hex": "6B4226"
         },
         {
           "name": "Темно-серый",
-          "hex": "5A5A5A",
-          "article_number": "0195"
+          "hex": "5A5A5A"
         },
         {
           "name": "Транспортный пурпурный",
-          "hex": "992572",
-          "article_number": "0192"
+          "hex": "992572"
         },
         {
           "name": "Золотой",
@@ -182,38 +177,31 @@
       "colors": [
         {
           "name": "Белый",
-          "hex": "F2F3F5",
-          "article_number": "0196"
+          "hex": "F2F3F5"
         },
         {
           "name": "Черный",
-          "hex": "1A1A1A",
-          "article_number": "0197"
+          "hex": "1A1A1A"
         },
         {
           "name": "Бирюзовый",
-          "hex": "2BAFA0",
-          "article_number": "0141"
+          "hex": "2BAFA0"
         },
         {
           "name": "Желтый",
-          "hex": "FFD400",
-          "article_number": "0142"
+          "hex": "FFD400"
         },
         {
           "name": "Зеленый",
-          "hex": "2E7D32",
-          "article_number": "0143"
+          "hex": "2E7D32"
         },
         {
           "name": "Красный",
-          "hex": "C81E2E",
-          "article_number": "0144"
+          "hex": "C81E2E"
         },
         {
           "name": "Мраморный",
           "hex": "D9D5CC",
-          "article_number": "0145",
           "pattern": "marble"
         },
         {
@@ -256,54 +244,44 @@
       "colors": [
         {
           "name": "Белый",
-          "hex": "F2F3F5",
-          "article_number": "0126"
+          "hex": "F2F3F5"
         },
         {
           "name": "Розовый",
-          "hex": "F28BB2",
-          "article_number": "0127"
+          "hex": "F28BB2"
         },
         {
           "name": "Дымчатый",
           "hex": "9C9C9C",
-          "article_number": "0198",
           "translucent": true
         },
         {
           "name": "Желтый",
-          "hex": "FFD400",
-          "article_number": "0128"
+          "hex": "FFD400"
         },
         {
           "name": "Голубой",
-          "hex": "6FB7E8",
-          "article_number": "0129"
+          "hex": "6FB7E8"
         },
         {
           "name": "Синий",
-          "hex": "2255B8",
-          "article_number": "0130"
+          "hex": "2255B8"
         },
         {
           "name": "Фиолетовый",
-          "hex": "7B3FA0",
-          "article_number": "0131"
+          "hex": "7B3FA0"
         },
         {
           "name": "Оранжевый",
-          "hex": "F05A1E",
-          "article_number": "0132"
+          "hex": "F05A1E"
         },
         {
           "name": "Зеленый",
-          "hex": "2E7D32",
-          "article_number": "0133"
+          "hex": "2E7D32"
         },
         {
           "name": "Изумрудный",
-          "hex": "0F7B3E",
-          "article_number": "0134"
+          "hex": "0F7B3E"
         }
       ],
       "finish": "glossy"
@@ -333,8 +311,7 @@
       "colors": [
         {
           "name": "Натуральный",
-          "hex": "E8E4D8",
-          "article_number": "0169"
+          "hex": "E8E4D8"
         },
         {
           "name": "Голубой",
@@ -342,23 +319,19 @@
         },
         {
           "name": "Зеленый",
-          "hex": "2E7D32",
-          "article_number": "0170"
+          "hex": "2E7D32"
         },
         {
           "name": "Красный",
-          "hex": "C81E2E",
-          "article_number": "0171"
+          "hex": "C81E2E"
         },
         {
           "name": "Оранжевый",
-          "hex": "F05A1E",
-          "article_number": "0172"
+          "hex": "F05A1E"
         },
         {
           "name": "Жёлтый",
-          "hex": "FFD400",
-          "article_number": "0173"
+          "hex": "FFD400"
         }
       ]
     },
@@ -387,38 +360,31 @@
       "colors": [
         {
           "name": "Голубой",
-          "hex": "BFD9E8",
-          "article_number": "0118"
+          "hex": "BFD9E8"
         },
         {
           "name": "Желтый",
-          "hex": "F5EFA8",
-          "article_number": "0119"
+          "hex": "F5EFA8"
         },
         {
           "name": "Зеленый",
-          "hex": "BFD9B8",
-          "article_number": "0120"
+          "hex": "BFD9B8"
         },
         {
           "name": "Оранжевый",
-          "hex": "F5D5A8",
-          "article_number": "0121"
+          "hex": "F5D5A8"
         },
         {
           "name": "Розовый",
-          "hex": "F5C2CF",
-          "article_number": "0122"
+          "hex": "F5C2CF"
         },
         {
           "name": "Синий",
-          "hex": "A8C4E8",
-          "article_number": "0123"
+          "hex": "A8C4E8"
         },
         {
           "name": "Фиолетовый",
-          "hex": "C9A6D9",
-          "article_number": "0124"
+          "hex": "C9A6D9"
         },
         {
           "name": "Хаки",
@@ -451,28 +417,23 @@
       "colors": [
         {
           "name": "Черный",
-          "hex": "1A1A1A",
-          "article_number": "0162"
+          "hex": "1A1A1A"
         },
         {
           "name": "Белый",
-          "hex": "F2F3F5",
-          "article_number": "0137"
+          "hex": "F2F3F5"
         },
         {
           "name": "Серый",
-          "hex": "9A9A9A",
-          "article_number": "0156"
+          "hex": "9A9A9A"
         },
         {
           "name": "Красный",
-          "hex": "C81E2E",
-          "article_number": "0147"
+          "hex": "C81E2E"
         },
         {
           "name": "Серебро",
-          "hex": "C9CCD1",
-          "article_number": "0155"
+          "hex": "C9CCD1"
         }
       ]
     },
@@ -541,24 +502,21 @@
           "hex": [
             "C41E3A",
             "8A8B58"
-          ],
-          "article_number": "0222"
+          ]
         },
         {
           "name": "Золото-дымчатый",
           "hex": [
             "D4A64A",
             "9C9C9C"
-          ],
-          "article_number": "0223"
+          ]
         },
         {
           "name": "Хаки-маджента",
           "hex": [
             "8A8B58",
             "F5169B"
-          ],
-          "article_number": "0224"
+          ]
         }
       ]
     },
@@ -625,8 +583,7 @@
       "colors": [
         {
           "name": "Черный",
-          "hex": "1A1A1A",
-          "article_number": "0164"
+          "hex": "1A1A1A"
         },
         {
           "name": "Белый",
@@ -640,7 +597,6 @@
         {
           "name": "Натуральный прозрачный с блеском",
           "hex": "FFFFFF44",
-          "article_number": "0012",
           "translucent": true,
           "finish": "glossy"
         },
@@ -655,8 +611,7 @@
         },
         {
           "name": "Бежевый",
-          "hex": "D8C6A3",
-          "article_number": "0001"
+          "hex": "D8C6A3"
         },
         {
           "name": "Желтый",
@@ -665,7 +620,6 @@
         {
           "name": "Жёлтый прозрачный флуоресцентный",
           "hex": "E8FF0044",
-          "article_number": "0014",
           "translucent": true
         },
         {
@@ -675,14 +629,12 @@
         {
           "name": "Жёлтый прозрачный флуоресцентный с блеском",
           "hex": "E8FF0044",
-          "article_number": "0013",
           "translucent": true,
           "finish": "glossy"
         },
         {
           "name": "Золотой",
-          "hex": "D4A64A",
-          "article_number": "0188"
+          "hex": "D4A64A"
         },
         {
           "name": "Красный",
@@ -703,20 +655,17 @@
         {
           "name": "Фиолетовый прозрачный",
           "hex": "8A2BE244",
-          "article_number": "0044",
           "translucent": true
         },
         {
           "name": "Фиолетовый прозрачный с блеском",
           "hex": "8A2BE244",
-          "article_number": "0045",
           "translucent": true,
           "finish": "glossy"
         },
         {
           "name": "Фиолетовый прозрачный с перламутром",
           "hex": "8A2BE244",
-          "article_number": "0043",
           "translucent": true,
           "finish": "glossy"
         },
@@ -750,7 +699,6 @@
         {
           "name": "Голубой прозрачный с перламутром",
           "hex": "6FB7E844",
-          "article_number": "0009",
           "translucent": true,
           "finish": "glossy"
         },
@@ -761,26 +709,22 @@
         {
           "name": "Зеленый прозрачный",
           "hex": "2E7D3244",
-          "article_number": "0017",
           "translucent": true
         },
         {
           "name": "Зеленый прозрачный с блеском",
           "hex": "2E7D3244",
-          "article_number": "0018",
           "translucent": true,
           "finish": "glossy"
         },
         {
           "name": "Зеленый прозрачный флуоресцентный",
           "hex": "2E7D3244",
-          "article_number": "0019",
           "translucent": true
         },
         {
           "name": "Салатный флуоресцентный",
-          "hex": "B4FF39",
-          "article_number": "0020"
+          "hex": "B4FF39"
         },
         {
           "name": "Оранжевый прозрачный флуоресцентный",
@@ -798,7 +742,6 @@
         {
           "name": "Бирюзовый прозрачный",
           "hex": "2BAFA044",
-          "article_number": "0005",
           "translucent": true
         },
         {
@@ -823,8 +766,7 @@
         },
         {
           "name": "Транспортный пурпурный",
-          "hex": "992572",
-          "article_number": "0041"
+          "hex": "992572"
         },
         {
           "name": "Мраморный",
@@ -838,7 +780,6 @@
         {
           "name": "Черный дымчатый",
           "hex": "3A3A3A",
-          "article_number": "0165",
           "translucent": true
         }
       ]
@@ -868,53 +809,43 @@
       "colors": [
         {
           "name": "Белый",
-          "hex": "F2F3F5",
-          "article_number": "0163"
+          "hex": "F2F3F5"
         },
         {
           "name": "Черный",
-          "hex": "1A1A1A",
-          "article_number": "0234"
+          "hex": "1A1A1A"
         },
         {
           "name": "Желтый",
-          "hex": "FFD400",
-          "article_number": "0251"
+          "hex": "FFD400"
         },
         {
           "name": "Оранжевый",
-          "hex": "F05A1E",
-          "article_number": "0252"
+          "hex": "F05A1E"
         },
         {
           "name": "Красный",
-          "hex": "C81E2E",
-          "article_number": "0253"
+          "hex": "C81E2E"
         },
         {
           "name": "Фиолетовый",
-          "hex": "7B3FA0",
-          "article_number": "0254"
+          "hex": "7B3FA0"
         },
         {
           "name": "Синий",
-          "hex": "2255B8",
-          "article_number": "0255"
+          "hex": "2255B8"
         },
         {
           "name": "Бирюзовый",
-          "hex": "2BAFA0",
-          "article_number": "0256"
+          "hex": "2BAFA0"
         },
         {
           "name": "Изумрудный",
-          "hex": "17A64B",
-          "article_number": "0257"
+          "hex": "17A64B"
         },
         {
           "name": "Бежевый",
-          "hex": "D8C6A3",
-          "article_number": "0235"
+          "hex": "D8C6A3"
         },
         {
           "name": "Слоновая кость",
@@ -957,8 +888,7 @@
       "colors": [
         {
           "name": "Хаки",
-          "hex": "B7B08A",
-          "article_number": "0047"
+          "hex": "B7B08A"
         },
         {
           "name": "Фиолетовый",
@@ -982,13 +912,11 @@
         },
         {
           "name": "Желтый",
-          "hex": "F5EFA8",
-          "article_number": "0048"
+          "hex": "F5EFA8"
         },
         {
           "name": "Синий",
-          "hex": "A8C4E8",
-          "article_number": "0052"
+          "hex": "A8C4E8"
         }
       ]
     },
@@ -1017,13 +945,11 @@
       "colors": [
         {
           "name": "Черный",
-          "hex": "1A1A1A",
-          "article_number": "0055"
+          "hex": "1A1A1A"
         },
         {
           "name": "Белый",
-          "hex": "F2F3F5",
-          "article_number": "0056"
+          "hex": "F2F3F5"
         },
         {
           "name": "Серый",
@@ -1104,18 +1030,15 @@
       "colors": [
         {
           "name": "Натуральный",
-          "hex": "E8E4D8",
-          "article_number": "0219"
+          "hex": "E8E4D8"
         },
         {
           "name": "Черный",
-          "hex": "1A1A1A",
-          "article_number": "0220"
+          "hex": "1A1A1A"
         },
         {
           "name": "Белый",
-          "hex": "F2F3F5",
-          "article_number": "0221"
+          "hex": "F2F3F5"
         }
       ]
     },
@@ -1210,13 +1133,11 @@
       "colors": [
         {
           "name": "Черный",
-          "hex": "1A1A1A",
-          "article_number": "0201"
+          "hex": "1A1A1A"
         },
         {
           "name": "Белый",
-          "hex": "F2F3F5",
-          "article_number": "0202"
+          "hex": "F2F3F5"
         },
         {
           "name": "Натуральный",
@@ -1244,8 +1165,7 @@
         },
         {
           "name": "Серый",
-          "hex": "9A9A9A",
-          "article_number": "0177"
+          "hex": "9A9A9A"
         }
       ]
     },
@@ -1274,18 +1194,15 @@
       "colors": [
         {
           "name": "Черный",
-          "hex": "1A1A1A",
-          "article_number": "0206"
+          "hex": "1A1A1A"
         },
         {
           "name": "Натуральный",
-          "hex": "E8E4D8",
-          "article_number": "0207"
+          "hex": "E8E4D8"
         },
         {
           "name": "Белый",
-          "hex": "F2F3F5",
-          "article_number": "0208"
+          "hex": "F2F3F5"
         }
       ]
     },
@@ -1314,13 +1231,11 @@
       "colors": [
         {
           "name": "Натуральный",
-          "hex": "E8E4D8",
-          "article_number": "0242"
+          "hex": "E8E4D8"
         },
         {
           "name": "Красный",
-          "hex": "C81E2E",
-          "article_number": "0243"
+          "hex": "C81E2E"
         }
       ]
     },
