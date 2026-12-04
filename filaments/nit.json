@@ -1,1493 +1,1493 @@
 {
-  "manufacturer": "Пластик НИТ",
-  "filaments": [
-    {
-      "name": "ABS CF10 {color_name}",
-      "material": "ABS",
-      "density": 1.18,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
+    "manufacturer": "Пластик НИТ",
+    "filaments": [
         {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
+            "name": "ABS CF10 {color_name}",
+            "material": "ABS",
+            "density": 1.18,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 92,
+            "colors": [
+                {
+                    "name": "Стандартный",
+                    "hex": "3A3A3A"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
         },
         {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
+            "name": "ABS GF10 {color_name}",
+            "material": "ABS",
+            "density": 1.22,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 92,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "ABS GF30 {color_name}",
+            "material": "ABS",
+            "density": 1.35,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 92,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                }
+            ]
+        },
+        {
+            "name": "ABS SiO10 {color_name}",
+            "material": "ABS",
+            "density": 1.22,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 92,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                }
+            ]
+        },
+        {
+            "name": "ABS {color_name}",
+            "material": "ABS",
+            "density": 1.05,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 92,
+            "colors": [
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "FFD400"
+                },
+                {
+                    "name": "Жёлтый флуоресцентный кислотный",
+                    "hex": "CCFF00"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "2E7D32"
+                },
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F05A1E"
+                },
+                {
+                    "name": "Розовый",
+                    "hex": "F28BB2"
+                },
+                {
+                    "name": "Салатный флуоресцентный",
+                    "hex": "B4FF39"
+                },
+                {
+                    "name": "Серебряный",
+                    "hex": "C9CCD1"
+                },
+                {
+                    "name": "Серый",
+                    "hex": "9A9A9A"
+                },
+                {
+                    "name": "Синий",
+                    "hex": "2255B8"
+                },
+                {
+                    "name": "Транспортный пурпурный",
+                    "hex": "992572"
+                },
+                {
+                    "name": "Хаки",
+                    "hex": "8A8B58"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "HIPS {color_name}",
+            "material": "HIPS",
+            "density": 1.04,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 92,
+            "colors": [
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PA-6 CF10 {color_name}",
+            "material": "PA",
+            "density": 1.19,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 260,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Стандартный",
+                    "hex": "3A3A3A"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PA-6 GF10 {color_name}",
+            "material": "PA",
+            "density": 1.22,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 260,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                }
+            ]
+        },
+        {
+            "name": "PA-6 {color_name}",
+            "material": "PA",
+            "density": 1.14,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 260,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PA-612 CF15 {color_name}",
+            "material": "PA",
+            "density": 1.22,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 260,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PA-612 GF20 {color_name}",
+            "material": "PA",
+            "density": 1.3,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 260,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PA-612 {color_name}",
+            "material": "PA",
+            "density": 1.14,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 260,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PETG CF10 {color_name}",
+            "material": "PETG",
+            "density": 1.3,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Стандартный",
+                    "hex": "3A3A3A"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PETG GF10 {color_name}",
+            "material": "PETG",
+            "density": 1.32,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PETG GF30 {color_name}",
+            "material": "PETG",
+            "density": 1.45,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                }
+            ]
+        },
+        {
+            "name": "PETG Pastel {color_name}",
+            "material": "PETG",
+            "density": 1.27,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Голубой",
+                    "hex": "BFD9E8"
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "F5EFA8"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "BFD9B8"
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F5D5A8"
+                },
+                {
+                    "name": "Розовый",
+                    "hex": "F5C2CF"
+                },
+                {
+                    "name": "Синий",
+                    "hex": "A8C4E8"
+                },
+                {
+                    "name": "Фиолетовый",
+                    "hex": "C9A6D9"
+                },
+                {
+                    "name": "Хаки",
+                    "hex": "B7B08A"
+                }
+            ]
+        },
+        {
+            "name": "PETG SiO10 {color_name}",
+            "material": "PETG",
+            "density": 1.32,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                }
+            ]
+        },
+        {
+            "name": "PETG {color_name}",
+            "material": "PETG",
+            "density": 1.27,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 90,
+            "colors": [
+                {
+                    "name": "Бежевый",
+                    "hex": "D8C6A3"
+                },
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Белый лунный",
+                    "hex": "F8F7F2",
+                    "translucent": true
+                },
+                {
+                    "name": "Бирюзовый",
+                    "hex": "2BAFA0"
+                },
+                {
+                    "name": "Бирюзовый прозрачный",
+                    "hex": "2BAFA044",
+                    "translucent": true
+                },
+                {
+                    "name": "Бордово-фиолетовый",
+                    "hex": "6D2242"
+                },
+                {
+                    "name": "Голубой",
+                    "hex": "6FB7E8"
+                },
+                {
+                    "name": "Голубой прозрачный",
+                    "hex": "6FB7E844",
+                    "translucent": true
+                },
+                {
+                    "name": "Голубой прозрачный с перламутром",
+                    "hex": "A0D8F044",
+                    "finish": "glossy",
+                    "translucent": true
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "FFD400"
+                },
+                {
+                    "name": "Жёлтый прозрачный флуоресцентный",
+                    "hex": "E8FF0044",
+                    "translucent": true
+                },
+                {
+                    "name": "Жёлтый прозрачный флуоресцентный с блеском",
+                    "hex": "F2FF0044",
+                    "finish": "glossy",
+                    "translucent": true
+                },
+                {
+                    "name": "Жёлтый флуоресцентный",
+                    "hex": "E8FF00"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "2E7D32"
+                },
+                {
+                    "name": "Зеленый прозрачный",
+                    "hex": "35C04A44",
+                    "translucent": true
+                },
+                {
+                    "name": "Зеленый прозрачный с блеском",
+                    "hex": "2E7D3244",
+                    "finish": "glossy",
+                    "translucent": true
+                },
+                {
+                    "name": "Зеленый прозрачный флуоресцентный",
+                    "hex": "7FFF0044",
+                    "translucent": true
+                },
+                {
+                    "name": "Золотой",
+                    "hex": "D4A64A"
+                },
+                {
+                    "name": "Изумрудный",
+                    "hex": "0F7B3E"
+                },
+                {
+                    "name": "Кирпичный",
+                    "hex": "A84A32"
+                },
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Мраморный",
+                    "hex": "D9D5CC",
+                    "pattern": "marble"
+                },
+                {
+                    "name": "Натуральный прозрачный",
+                    "hex": "FFFFFF44",
+                    "translucent": true
+                },
+                {
+                    "name": "Натуральный прозрачный с блеском",
+                    "hex": "FFFFF044",
+                    "finish": "glossy",
+                    "translucent": true
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F05A1E"
+                },
+                {
+                    "name": "Оранжевый прозрачный флуоресцентный",
+                    "hex": "FFA50044",
+                    "translucent": true
+                },
+                {
+                    "name": "Розовый",
+                    "hex": "F28BB2"
+                },
+                {
+                    "name": "Салатный флуоресцентный",
+                    "hex": "B4FF39"
+                },
+                {
+                    "name": "Светло-серый",
+                    "hex": "BFBFBF"
+                },
+                {
+                    "name": "Серебро",
+                    "hex": "C9CCD1"
+                },
+                {
+                    "name": "Синий",
+                    "hex": "2255B8"
+                },
+                {
+                    "name": "Синий кобальтовый",
+                    "hex": "1C4E9D"
+                },
+                {
+                    "name": "Синий металлик",
+                    "hex": "4A6FA5"
+                },
+                {
+                    "name": "Синий прозрачный с блеском",
+                    "hex": "2255B844",
+                    "finish": "glossy",
+                    "translucent": true
+                },
+                {
+                    "name": "Слоновая кость",
+                    "hex": "F5EFE0"
+                },
+                {
+                    "name": "Транспортный пурпурный",
+                    "hex": "992572"
+                },
+                {
+                    "name": "Фиолетовый",
+                    "hex": "7B3FA0"
+                },
+                {
+                    "name": "Фиолетовый прозрачный",
+                    "hex": "9B3FD944",
+                    "translucent": true
+                },
+                {
+                    "name": "Фиолетовый прозрачный с блеском",
+                    "hex": "8A2BE244",
+                    "finish": "glossy",
+                    "translucent": true
+                },
+                {
+                    "name": "Фиолетовый прозрачный с перламутром",
+                    "hex": "A06AC844",
+                    "finish": "glossy",
+                    "translucent": true
+                },
+                {
+                    "name": "Хаки",
+                    "hex": "8A8B58"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                },
+                {
+                    "name": "Черный дымчатый",
+                    "hex": "3A3A3A",
+                    "translucent": true
+                },
+                {
+                    "name": "Шоколадный",
+                    "hex": "6B4226"
+                }
+            ]
+        },
+        {
+            "name": "PETG матовый {color_name}",
+            "material": "PETG",
+            "density": 1.27,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 240,
+            "bed_temp": 90,
+            "finish": "matte",
+            "colors": [
+                {
+                    "name": "Бежевый",
+                    "hex": "D8C6A3"
+                },
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Бирюзовый",
+                    "hex": "2BAFA0"
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "FFD400"
+                },
+                {
+                    "name": "Изумрудный",
+                    "hex": "17A64B"
+                },
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Мраморный",
+                    "hex": "D9D5CC",
+                    "pattern": "marble"
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F05A1E"
+                },
+                {
+                    "name": "Синий",
+                    "hex": "2255B8"
+                },
+                {
+                    "name": "Синий кобальтовый",
+                    "hex": "1C4E9D"
+                },
+                {
+                    "name": "Слоновая кость",
+                    "hex": "F5EFE0"
+                },
+                {
+                    "name": "Фиолетовый",
+                    "hex": "7B3FA0"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PLA Aero {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 230,
+            "bed_temp": 65,
+            "colors": [
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Хаки",
+                    "hex": "8A8B58"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PLA HS {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Серебро",
+                    "hex": "C9CCD1"
+                },
+                {
+                    "name": "Серый",
+                    "hex": "9A9A9A"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PLA Pastel {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Голубой",
+                    "hex": "BFD9E8"
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "F5EFA8"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "BFD9B8"
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F5D5A8"
+                },
+                {
+                    "name": "Розовый",
+                    "hex": "F5C2CF"
+                },
+                {
+                    "name": "Синий",
+                    "hex": "A8C4E8"
+                },
+                {
+                    "name": "Фиолетовый",
+                    "hex": "C9A6D9"
+                },
+                {
+                    "name": "Хаки",
+                    "hex": "B7B08A"
+                }
+            ]
+        },
+        {
+            "name": "PLA Silk HS {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 60,
+            "finish": "glossy",
+            "colors": [
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Голубой",
+                    "hex": "6FB7E8"
+                },
+                {
+                    "name": "Дымчатый",
+                    "hex": "9C9C9C",
+                    "translucent": true
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "FFD400"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "2E7D32"
+                },
+                {
+                    "name": "Изумрудный",
+                    "hex": "0F7B3E"
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F05A1E"
+                },
+                {
+                    "name": "Розовый",
+                    "hex": "F28BB2"
+                },
+                {
+                    "name": "Синий",
+                    "hex": "2255B8"
+                },
+                {
+                    "name": "Фиолетовый",
+                    "hex": "7B3FA0"
+                }
+            ]
+        },
+        {
+            "name": "PLA {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 500,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Бежевый",
+                    "hex": "D8C6A3"
+                },
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Бирюзовый",
+                    "hex": "2BAFA0"
+                },
+                {
+                    "name": "Голубой",
+                    "hex": "6FB7E8"
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "FFD400"
+                },
+                {
+                    "name": "Жёлтый флуоресцентный кислотный",
+                    "hex": "CCFF00"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "2E7D32"
+                },
+                {
+                    "name": "Золотой",
+                    "hex": "D4A64A"
+                },
+                {
+                    "name": "Изумрудный",
+                    "hex": "0F7B3E"
+                },
+                {
+                    "name": "Кирпичный",
+                    "hex": "A84A32"
+                },
+                {
+                    "name": "Коричневый",
+                    "hex": "5C3A21"
+                },
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Маджента флуоресцентный",
+                    "hex": "F5169B"
+                },
+                {
+                    "name": "Мраморный",
+                    "hex": "D9D5CC",
+                    "pattern": "marble"
+                },
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F05A1E"
+                },
+                {
+                    "name": "Розовый",
+                    "hex": "F28BB2"
+                },
+                {
+                    "name": "Салатный",
+                    "hex": "B4FF39"
+                },
+                {
+                    "name": "Серебряный",
+                    "hex": "C9CCD1"
+                },
+                {
+                    "name": "Серый",
+                    "hex": "9A9A9A"
+                },
+                {
+                    "name": "Синий",
+                    "hex": "2255B8"
+                },
+                {
+                    "name": "Синий кобальтовый",
+                    "hex": "1C4E9D"
+                },
+                {
+                    "name": "Синий металлик",
+                    "hex": "4A6FA5"
+                },
+                {
+                    "name": "Слоновая кость",
+                    "hex": "F5EFE0"
+                },
+                {
+                    "name": "Темно-серый",
+                    "hex": "5A5A5A"
+                },
+                {
+                    "name": "Транспортный пурпурный",
+                    "hex": "992572"
+                },
+                {
+                    "name": "Фиолетовый",
+                    "hex": "7B3FA0"
+                },
+                {
+                    "name": "Хаки",
+                    "hex": "8A8B58"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                },
+                {
+                    "name": "Шоколад",
+                    "hex": "6B4226"
+                }
+            ]
+        },
+        {
+            "name": "PLA двухцветный {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Вишня-хаки",
+                    "hexes": [
+                        "C41E3A",
+                        "8A8B58"
+                    ]
+                },
+                {
+                    "name": "Золото-дымчатый",
+                    "hexes": [
+                        "D4A64A",
+                        "9C9C9C"
+                    ]
+                },
+                {
+                    "name": "Хаки-маджента",
+                    "hexes": [
+                        "B7A55E",
+                        "F5169B"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "PLA люминесцентный {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Голубой",
+                    "hex": "6FB7E8"
+                },
+                {
+                    "name": "Жёлтый",
+                    "hex": "FFD400"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "2E7D32"
+                },
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F05A1E"
+                }
+            ]
+        },
+        {
+            "name": "PLA матовый {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 60,
+            "finish": "matte",
+            "colors": [
+                {
+                    "name": "Бежевый",
+                    "hex": "D8C6A3"
+                },
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Бирюзовый",
+                    "hex": "2BAFA0"
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "FFD400"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "2E7D32"
+                },
+                {
+                    "name": "Изумрудный",
+                    "hex": "0F7B3E"
+                },
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Мраморный",
+                    "hex": "D9D5CC",
+                    "pattern": "marble"
+                },
+                {
+                    "name": "Синий кобальтовый",
+                    "hex": "1C4E9D"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "PLA трёхцветный {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Синий-белый-красный",
+                    "hexes": [
+                        "2255B8",
+                        "F2F3F5",
+                        "C81E2E"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "TPU 60D {color_name}",
+            "material": "TPU",
+            "density": 1.21,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 40,
+            "colors": [
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                }
+            ]
+        },
+        {
+            "name": "TPU 75A {color_name}",
+            "material": "TPU",
+            "density": 1.21,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 40,
+            "colors": [
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Желтый",
+                    "hex": "FFD400"
+                },
+                {
+                    "name": "Зеленый",
+                    "hex": "2E7D32"
+                },
+                {
+                    "name": "Красный",
+                    "hex": "C81E2E"
+                },
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Оранжевый",
+                    "hex": "F05A1E"
+                },
+                {
+                    "name": "Серый",
+                    "hex": "9A9A9A"
+                },
+                {
+                    "name": "Синий",
+                    "hex": "2255B8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
+        },
+        {
+            "name": "TPU 90A {color_name}",
+            "material": "TPU",
+            "density": 1.21,
+            "diameters": [
+                1.75
+            ],
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150,
+                    "spool_type": "plastic"
+                }
+            ],
+            "extruder_temp": 220,
+            "bed_temp": 40,
+            "colors": [
+                {
+                    "name": "Белый",
+                    "hex": "F2F3F5"
+                },
+                {
+                    "name": "Натуральный",
+                    "hex": "E8E4D8"
+                },
+                {
+                    "name": "Черный",
+                    "hex": "1A1A1A"
+                }
+            ]
         }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 92,
-      "colors": [
-        {
-          "name": "Стандартный",
-          "hex": "3A3A3A"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "ABS GF10 {color_name}",
-      "material": "ABS",
-      "density": 1.22,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 92,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "ABS GF30 {color_name}",
-      "material": "ABS",
-      "density": 1.35,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 92,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        }
-      ]
-    },
-    {
-      "name": "ABS SiO10 {color_name}",
-      "material": "ABS",
-      "density": 1.22,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 92,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        }
-      ]
-    },
-    {
-      "name": "ABS {color_name}",
-      "material": "ABS",
-      "density": 1.05,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 92,
-      "colors": [
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Желтый",
-          "hex": "FFD400"
-        },
-        {
-          "name": "Жёлтый флуоресцентный кислотный",
-          "hex": "CCFF00"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "2E7D32"
-        },
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F05A1E"
-        },
-        {
-          "name": "Розовый",
-          "hex": "F28BB2"
-        },
-        {
-          "name": "Салатный флуоресцентный",
-          "hex": "B4FF39"
-        },
-        {
-          "name": "Серебряный",
-          "hex": "C9CCD1"
-        },
-        {
-          "name": "Серый",
-          "hex": "9A9A9A"
-        },
-        {
-          "name": "Синий",
-          "hex": "2255B8"
-        },
-        {
-          "name": "Транспортный пурпурный",
-          "hex": "992572"
-        },
-        {
-          "name": "Хаки",
-          "hex": "8A8B58"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "HIPS {color_name}",
-      "material": "HIPS",
-      "density": 1.04,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 92,
-      "colors": [
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PA-6 CF10 {color_name}",
-      "material": "PA",
-      "density": 1.19,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 260,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Стандартный",
-          "hex": "3A3A3A"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PA-6 GF10 {color_name}",
-      "material": "PA",
-      "density": 1.22,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 260,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        }
-      ]
-    },
-    {
-      "name": "PA-6 {color_name}",
-      "material": "PA",
-      "density": 1.14,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 260,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PA-612 CF15 {color_name}",
-      "material": "PA",
-      "density": 1.22,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 260,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PA-612 GF20 {color_name}",
-      "material": "PA",
-      "density": 1.3,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 260,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PA-612 {color_name}",
-      "material": "PA",
-      "density": 1.14,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 260,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PETG CF10 {color_name}",
-      "material": "PETG",
-      "density": 1.3,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Стандартный",
-          "hex": "3A3A3A"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PETG GF10 {color_name}",
-      "material": "PETG",
-      "density": 1.32,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PETG GF30 {color_name}",
-      "material": "PETG",
-      "density": 1.45,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        }
-      ]
-    },
-    {
-      "name": "PETG Pastel {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Голубой",
-          "hex": "BFD9E8"
-        },
-        {
-          "name": "Желтый",
-          "hex": "F5EFA8"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "BFD9B8"
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F5D5A8"
-        },
-        {
-          "name": "Розовый",
-          "hex": "F5C2CF"
-        },
-        {
-          "name": "Синий",
-          "hex": "A8C4E8"
-        },
-        {
-          "name": "Фиолетовый",
-          "hex": "C9A6D9"
-        },
-        {
-          "name": "Хаки",
-          "hex": "B7B08A"
-        }
-      ]
-    },
-    {
-      "name": "PETG SiO10 {color_name}",
-      "material": "PETG",
-      "density": 1.32,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        }
-      ]
-    },
-    {
-      "name": "PETG {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Бежевый",
-          "hex": "D8C6A3"
-        },
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Белый лунный",
-          "hex": "F8F7F2",
-          "translucent": true
-        },
-        {
-          "name": "Бирюзовый",
-          "hex": "2BAFA0"
-        },
-        {
-          "name": "Бирюзовый прозрачный",
-          "hex": "2BAFA044",
-          "translucent": true
-        },
-        {
-          "name": "Бордово-фиолетовый",
-          "hex": "6D2242"
-        },
-        {
-          "name": "Голубой",
-          "hex": "6FB7E8"
-        },
-        {
-          "name": "Голубой прозрачный",
-          "hex": "6FB7E844",
-          "translucent": true
-        },
-        {
-          "name": "Голубой прозрачный с перламутром",
-          "hex": "A0D8F044",
-          "finish": "glossy",
-          "translucent": true
-        },
-        {
-          "name": "Желтый",
-          "hex": "FFD400"
-        },
-        {
-          "name": "Жёлтый прозрачный флуоресцентный",
-          "hex": "E8FF0044",
-          "translucent": true
-        },
-        {
-          "name": "Жёлтый прозрачный флуоресцентный с блеском",
-          "hex": "F2FF0044",
-          "finish": "glossy",
-          "translucent": true
-        },
-        {
-          "name": "Жёлтый флуоресцентный",
-          "hex": "E8FF00"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "2E7D32"
-        },
-        {
-          "name": "Зеленый прозрачный",
-          "hex": "35C04A44",
-          "translucent": true
-        },
-        {
-          "name": "Зеленый прозрачный с блеском",
-          "hex": "2E7D3244",
-          "finish": "glossy",
-          "translucent": true
-        },
-        {
-          "name": "Зеленый прозрачный флуоресцентный",
-          "hex": "7FFF0044",
-          "translucent": true
-        },
-        {
-          "name": "Золотой",
-          "hex": "D4A64A"
-        },
-        {
-          "name": "Изумрудный",
-          "hex": "0F7B3E"
-        },
-        {
-          "name": "Кирпичный",
-          "hex": "A84A32"
-        },
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Мраморный",
-          "hex": "D9D5CC",
-          "pattern": "marble"
-        },
-        {
-          "name": "Натуральный прозрачный",
-          "hex": "FFFFFF44",
-          "translucent": true
-        },
-        {
-          "name": "Натуральный прозрачный с блеском",
-          "hex": "FFFFF044",
-          "finish": "glossy",
-          "translucent": true
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F05A1E"
-        },
-        {
-          "name": "Оранжевый прозрачный флуоресцентный",
-          "hex": "FFA50044",
-          "translucent": true
-        },
-        {
-          "name": "Розовый",
-          "hex": "F28BB2"
-        },
-        {
-          "name": "Салатный флуоресцентный",
-          "hex": "B4FF39"
-        },
-        {
-          "name": "Светло-серый",
-          "hex": "BFBFBF"
-        },
-        {
-          "name": "Серебро",
-          "hex": "C9CCD1"
-        },
-        {
-          "name": "Синий",
-          "hex": "2255B8"
-        },
-        {
-          "name": "Синий кобальтовый",
-          "hex": "1C4E9D"
-        },
-        {
-          "name": "Синий металлик",
-          "hex": "4A6FA5"
-        },
-        {
-          "name": "Синий прозрачный с блеском",
-          "hex": "2255B844",
-          "finish": "glossy",
-          "translucent": true
-        },
-        {
-          "name": "Слоновая кость",
-          "hex": "F5EFE0"
-        },
-        {
-          "name": "Транспортный пурпурный",
-          "hex": "992572"
-        },
-        {
-          "name": "Фиолетовый",
-          "hex": "7B3FA0"
-        },
-        {
-          "name": "Фиолетовый прозрачный",
-          "hex": "9B3FD944",
-          "translucent": true
-        },
-        {
-          "name": "Фиолетовый прозрачный с блеском",
-          "hex": "8A2BE244",
-          "finish": "glossy",
-          "translucent": true
-        },
-        {
-          "name": "Фиолетовый прозрачный с перламутром",
-          "hex": "A06AC844",
-          "finish": "glossy",
-          "translucent": true
-        },
-        {
-          "name": "Хаки",
-          "hex": "8A8B58"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        },
-        {
-          "name": "Черный дымчатый",
-          "hex": "3A3A3A",
-          "translucent": true
-        },
-        {
-          "name": "Шоколадный",
-          "hex": "6B4226"
-        }
-      ]
-    },
-    {
-      "name": "PETG матовый {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 90,
-      "finish": "matte",
-      "colors": [
-        {
-          "name": "Бежевый",
-          "hex": "D8C6A3"
-        },
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Бирюзовый",
-          "hex": "2BAFA0"
-        },
-        {
-          "name": "Желтый",
-          "hex": "FFD400"
-        },
-        {
-          "name": "Изумрудный",
-          "hex": "17A64B"
-        },
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Мраморный",
-          "hex": "D9D5CC",
-          "pattern": "marble"
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F05A1E"
-        },
-        {
-          "name": "Синий",
-          "hex": "2255B8"
-        },
-        {
-          "name": "Синий кобальтовый",
-          "hex": "1C4E9D"
-        },
-        {
-          "name": "Слоновая кость",
-          "hex": "F5EFE0"
-        },
-        {
-          "name": "Фиолетовый",
-          "hex": "7B3FA0"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PLA Aero {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 230,
-      "bed_temp": 65,
-      "colors": [
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Хаки",
-          "hex": "8A8B58"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PLA HS {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Серебро",
-          "hex": "C9CCD1"
-        },
-        {
-          "name": "Серый",
-          "hex": "9A9A9A"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PLA Pastel {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "Голубой",
-          "hex": "BFD9E8"
-        },
-        {
-          "name": "Желтый",
-          "hex": "F5EFA8"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "BFD9B8"
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F5D5A8"
-        },
-        {
-          "name": "Розовый",
-          "hex": "F5C2CF"
-        },
-        {
-          "name": "Синий",
-          "hex": "A8C4E8"
-        },
-        {
-          "name": "Фиолетовый",
-          "hex": "C9A6D9"
-        },
-        {
-          "name": "Хаки",
-          "hex": "B7B08A"
-        }
-      ]
-    },
-    {
-      "name": "PLA Silk HS {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "finish": "glossy",
-      "colors": [
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Голубой",
-          "hex": "6FB7E8"
-        },
-        {
-          "name": "Дымчатый",
-          "hex": "9C9C9C",
-          "translucent": true
-        },
-        {
-          "name": "Желтый",
-          "hex": "FFD400"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "2E7D32"
-        },
-        {
-          "name": "Изумрудный",
-          "hex": "0F7B3E"
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F05A1E"
-        },
-        {
-          "name": "Розовый",
-          "hex": "F28BB2"
-        },
-        {
-          "name": "Синий",
-          "hex": "2255B8"
-        },
-        {
-          "name": "Фиолетовый",
-          "hex": "7B3FA0"
-        }
-      ]
-    },
-    {
-      "name": "PLA {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 500,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "Бежевый",
-          "hex": "D8C6A3"
-        },
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Бирюзовый",
-          "hex": "2BAFA0"
-        },
-        {
-          "name": "Голубой",
-          "hex": "6FB7E8"
-        },
-        {
-          "name": "Желтый",
-          "hex": "FFD400"
-        },
-        {
-          "name": "Жёлтый флуоресцентный кислотный",
-          "hex": "CCFF00"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "2E7D32"
-        },
-        {
-          "name": "Золотой",
-          "hex": "D4A64A"
-        },
-        {
-          "name": "Изумрудный",
-          "hex": "0F7B3E"
-        },
-        {
-          "name": "Кирпичный",
-          "hex": "A84A32"
-        },
-        {
-          "name": "Коричневый",
-          "hex": "5C3A21"
-        },
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Маджента флуоресцентный",
-          "hex": "F5169B"
-        },
-        {
-          "name": "Мраморный",
-          "hex": "D9D5CC",
-          "pattern": "marble"
-        },
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F05A1E"
-        },
-        {
-          "name": "Розовый",
-          "hex": "F28BB2"
-        },
-        {
-          "name": "Салатный",
-          "hex": "B4FF39"
-        },
-        {
-          "name": "Серебряный",
-          "hex": "C9CCD1"
-        },
-        {
-          "name": "Серый",
-          "hex": "9A9A9A"
-        },
-        {
-          "name": "Синий",
-          "hex": "2255B8"
-        },
-        {
-          "name": "Синий кобальтовый",
-          "hex": "1C4E9D"
-        },
-        {
-          "name": "Синий металлик",
-          "hex": "4A6FA5"
-        },
-        {
-          "name": "Слоновая кость",
-          "hex": "F5EFE0"
-        },
-        {
-          "name": "Темно-серый",
-          "hex": "5A5A5A"
-        },
-        {
-          "name": "Транспортный пурпурный",
-          "hex": "992572"
-        },
-        {
-          "name": "Фиолетовый",
-          "hex": "7B3FA0"
-        },
-        {
-          "name": "Хаки",
-          "hex": "8A8B58"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        },
-        {
-          "name": "Шоколад",
-          "hex": "6B4226"
-        }
-      ]
-    },
-    {
-      "name": "PLA двухцветный {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "Вишня-хаки",
-          "hexes": [
-            "C41E3A",
-            "8A8B58"
-          ]
-        },
-        {
-          "name": "Золото-дымчатый",
-          "hexes": [
-            "D4A64A",
-            "9C9C9C"
-          ]
-        },
-        {
-          "name": "Хаки-маджента",
-          "hexes": [
-            "B7A55E",
-            "F5169B"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "PLA люминесцентный {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "Голубой",
-          "hex": "6FB7E8"
-        },
-        {
-          "name": "Жёлтый",
-          "hex": "FFD400"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "2E7D32"
-        },
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F05A1E"
-        }
-      ]
-    },
-    {
-      "name": "PLA матовый {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "finish": "matte",
-      "colors": [
-        {
-          "name": "Бежевый",
-          "hex": "D8C6A3"
-        },
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Бирюзовый",
-          "hex": "2BAFA0"
-        },
-        {
-          "name": "Желтый",
-          "hex": "FFD400"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "2E7D32"
-        },
-        {
-          "name": "Изумрудный",
-          "hex": "0F7B3E"
-        },
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Мраморный",
-          "hex": "D9D5CC",
-          "pattern": "marble"
-        },
-        {
-          "name": "Синий кобальтовый",
-          "hex": "1C4E9D"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "PLA трёхцветный {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "Синий-белый-красный",
-          "hexes": [
-            "2255B8",
-            "F2F3F5",
-            "C81E2E"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "TPU 60D {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 40,
-      "colors": [
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        }
-      ]
-    },
-    {
-      "name": "TPU 75A {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 40,
-      "colors": [
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Желтый",
-          "hex": "FFD400"
-        },
-        {
-          "name": "Зеленый",
-          "hex": "2E7D32"
-        },
-        {
-          "name": "Красный",
-          "hex": "C81E2E"
-        },
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Оранжевый",
-          "hex": "F05A1E"
-        },
-        {
-          "name": "Серый",
-          "hex": "9A9A9A"
-        },
-        {
-          "name": "Синий",
-          "hex": "2255B8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    },
-    {
-      "name": "TPU 90A {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "diameters": [
-        1.75
-      ],
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 150,
-          "spool_type": "plastic"
-        }
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 40,
-      "colors": [
-        {
-          "name": "Белый",
-          "hex": "F2F3F5"
-        },
-        {
-          "name": "Натуральный",
-          "hex": "E8E4D8"
-        },
-        {
-          "name": "Черный",
-          "hex": "1A1A1A"
-        }
-      ]
-    }
-  ]
+    ]
 }
