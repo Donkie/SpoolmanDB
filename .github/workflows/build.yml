@@ -29,13 +29,8 @@ jobs:
         run: python3 scripts/format_filaments.py --check
       - name: Test filament formatter
         run: python3 scripts/test_format_filaments.py
-      - name: Install pipx
-        run: |
-          python3 -m pip install --user pipx
-          python3 -m pipx ensurepath
-        shell: bash
       - name: Install jsonschema
-        run: pipx install check-jsonschema
+        run: python3 -m pip install check-jsonschema
       - name: Validate Materials
         run: check-jsonschema --schemafile materials.schema.json materials.json
       - name: Validate Filaments
