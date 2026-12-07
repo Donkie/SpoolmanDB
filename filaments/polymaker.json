@@ -2483,6 +2483,118 @@
                     "hex": "676B6A"
                 }
             ]
+        },
+        {
+            "name": "Panchroma™ Semi-Translucent {color_name}",
+            "material": "PLA",
+            "density": 1.17,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 145.0,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp_range": [
+                25,
+                60
+            ],
+            "translucent": true,
+            "colors": [
+                {
+                    "name": "Cyan",
+                    "hex": "08ABFB",
+                    "transmission_distance": 8
+                },
+                {
+                    "name": "Magenta",
+                    "hex": "D93B90",
+                    "transmission_distance": 7.8
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "F9ED3D",
+                    "transmission_distance": 14
+                },
+                {
+                    "name": "Grey",
+                    "hex": "9199A4",
+                    "transmission_distance": 11.5
+                },
+                {
+                    "name": "Natural",
+                    "hex": "F7F3E2"
+                }
+            ]
+        },
+        {
+            "name": "Panchroma™ Extra-Translucent {color_name}",
+            "material": "PLA",
+            "density": 1.17,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 145.0,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp_range": [
+                25,
+                60
+            ],
+            "translucent": true,
+            "colors": [
+                {
+                    "name": "Natural",
+                    "hex": "E1E7E5"
+                },
+                {
+                    "name": "Red",
+                    "hex": "990002"
+                },
+                {
+                    "name": "Green",
+                    "hex": "008729"
+                },
+                {
+                    "name": "Light Green",
+                    "hex": "7FEBE2"
+                },
+                {
+                    "name": "Light Blue",
+                    "hex": "46BAE0"
+                },
+                {
+                    "name": "Light Purple",
+                    "hex": "A7A8D9"
+                },
+                {
+                    "name": "Light Pink",
+                    "hex": "EEBCC8"
+                },
+                {
+                    "name": "Brown",
+                    "hex": "C08559"
+                },
+                {
+                    "name": "Jade",
+                    "hex": "AAF2D6"
+                }
+            ]
         }
     ]
 }
