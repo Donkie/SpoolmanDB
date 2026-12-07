@@ -451,6 +451,68 @@
             ]
         },
         {
+            "name": "Translucent {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 154,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                210,
+                230
+            ],
+            "bed_temp_range": [
+                35,
+                65
+            ],
+            "translucent": true,
+            "colors": [
+                {
+                    "name": "Crystal White",
+                    "hex": "FDFCF1"
+                },
+                {
+                    "name": "Light Grey",
+                    "hex": "898D8D"
+                },
+                {
+                    "name": "Red",
+                    "hex": "C5003E"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FFD100"
+                },
+                {
+                    "name": "Light Blue",
+                    "hex": "5BC2E7"
+                },
+                {
+                    "name": "Green",
+                    "hex": "008755"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "F67599"
+                },
+                {
+                    "name": "Light Purple",
+                    "hex": "8B84D7"
+                },
+                {
+                    "name": "Rose Red",
+                    "hex": "DA1984"
+                }
+            ]
+        },
+        {
             "name": "{color_name}",
             "material": "PLA+",
             "density": 1.3,
