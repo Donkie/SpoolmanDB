@@ -85,6 +85,10 @@
                 {
                     "name": "Chocolate",
                     "hex": "5A3628"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
                 }
             ]
         },
