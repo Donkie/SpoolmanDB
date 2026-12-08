@@ -8,15 +8,15 @@
             "weights": [
                 {
                     "weight": 1100.0,
-                    "spool_weight": 120.0,
-                    "spool_type": "cardboard"
+                    "spool_weight": 200.0,
+                    "spool_type": "plastic"
                 }
             ],
             "diameters": [
                 1.75
             ],
-            "extruder_temp": 210,
-            "bed_temp": 60,
+            "extruder_temp": 215,
+            "bed_temp": 55,
             "colors": [
                 {
                     "name": "Black",
@@ -69,6 +69,26 @@
                 {
                     "name": "Blue Silk",
                     "hex": "49CCFF"
+                },
+                {
+                    "name": "Gold",
+                    "hex": "EFA537"
+                },
+                {
+                    "name": "Coffee",
+                    "hex": "362111"
+                },
+                {
+                    "name": "Beige",
+                    "hex": "F0E0D6"
+                },
+                {
+                    "name": "Chocolate",
+                    "hex": "5A3628"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
                 }
             ]
         },
