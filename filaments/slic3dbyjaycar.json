@@ -1,0 +1,138 @@
+{
+    "manufacturer": "Slic3D by Jaycar",
+    "filaments": [
+        {
+            "name": "{color_name} - Refill",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 0
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp_range": [
+                35,
+                65
+            ],
+            "colors": [
+                {
+                    "name": "Apple Green",
+                    "hex": "c8fd77"
+                },
+                {
+                    "name": "Beige",
+                    "hex": "f6e2c4"
+                },
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Cocoa Brown",
+                    "hex": "322F2F"
+                },
+                {
+                    "name": "Green",
+                    "hex": "00ff44"
+                },
+                {
+                    "name": "Grey",
+                    "hex": "666666"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "ffb0d8"
+                },
+                {
+                    "name": "Red",
+                    "hex": "c80000"
+                },
+                {
+                    "name": "White",
+                    "hex": "ffffff"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "ffff00"
+                }
+            ]
+        },
+        {
+            "name": "{color_name}",
+            "material": "PETG",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 130
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                240,
+                260
+            ],
+            "bed_temp_range": [
+                65,
+                75
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "022cac"
+                },
+                {
+                    "name": "Brown",
+                    "hex": "522100"
+                },
+                {
+                    "name": "Grey",
+                    "hex": "adaeb1"
+                },
+                {
+                    "name": "Green",
+                    "hex": "008000"
+                },
+                {
+                    "name": "Orange",
+                    "hex": "ff7214"
+                },
+                {
+                    "name": "Red",
+                    "hex": "ff0000"
+                },
+                {
+                    "name": "Space Grey",
+                    "hex": "4f4f4f"
+                },
+                {
+                    "name": "Transparent",
+                    "hex": "d6d6d622",
+                    "translucent": true
+                },
+                {
+                    "name": "White",
+                    "hex": "ffffff"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "ffff00"
+                }
+            ]
+        }
+    ]
+}
