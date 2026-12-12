@@ -10,39 +10,10 @@
                     "weight": 500.0,
                     "spool_weight": 190.0,
                     "spool_type": "cardboard"
-                }
-            ],
-            "diameters": [
-                1.75
-            ],
-            "extruder_temp_range": [
-                260,
-                300
-            ],
-            "bed_temp_range": [
-                25,
-                50
-            ],
-            "colors": [
-                {
-                    "name": "Black",
-                    "hex": "000000"
-                }
-            ]
-        },
-        {
-            "name": "Fiberon™ {color_name}",
-            "material": "PA6-CF20",
-            "density": 1.17,
-            "weights": [
-                {
-                    "weight": 500.0,
-                    "spool_weight": 190.0,
-                    "spool_type": "cardboard"
                 },
                 {
-                    "weight": 2000.0,
-                    "spool_weight": 370.0,
+                    "weight": 3000,
+                    "spool_weight": 425,
                     "spool_type": "cardboard"
                 }
             ],
@@ -60,9 +31,55 @@
             "colors": [
                 {
                     "name": "Black",
-                    "hex": "000000"
+                    "hex": "302F2F"
                 }
-            ]
+            ],
+            "fill": "carbon fiber"
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PA6-CF20",
+            "density": 1.17,
+            "weights": [
+                {
+                    "weight": 500.0,
+                    "spool_weight": 190.0,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 1000,
+                    "spool_weight": 140,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 2000.0,
+                    "spool_weight": 370.0,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                280,
+                300
+            ],
+            "bed_temp_range": [
+                25,
+                50
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "312F2F"
+                }
+            ],
+            "fill": "carbon fiber"
         },
         {
             "name": "Fiberon™ {color_name}",
@@ -77,6 +94,11 @@
                 {
                     "weight": 2000.0,
                     "spool_weight": 370.0,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
                     "spool_type": "cardboard"
                 }
             ],
@@ -94,7 +116,472 @@
             "colors": [
                 {
                     "name": "Grey",
-                    "hex": "9b9b9b"
+                    "hex": "75787B"
+                }
+            ],
+            "fill": "glass fiber"
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PET-GF15",
+            "density": 1.43,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 140,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                280,
+                310
+            ],
+            "bed_temp_range": [
+                70,
+                80
+            ],
+            "fill": "glass fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Dark Grey",
+                    "hex": "0F191F"
+                },
+                {
+                    "name": "Light Grey",
+                    "hex": "A9ABAF"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "6E9EFF"
+                },
+                {
+                    "name": "Red",
+                    "hex": "CC0033"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PET-GF15",
+            "density": 1.43,
+            "weights": [
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                280,
+                310
+            ],
+            "bed_temp_range": [
+                70,
+                80
+            ],
+            "fill": "glass fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "ASA-CF08",
+            "density": 1.094,
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 190,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                260,
+                280
+            ],
+            "bed_temp_range": [
+                90,
+                100
+            ],
+            "fill": "carbon fiber",
+            "finish": "matte",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Dark Grey",
+                    "hex": "4D5E70"
+                },
+                {
+                    "name": "Light Grey",
+                    "hex": "ADC4D6"
+                },
+                {
+                    "name": "Navy Blue",
+                    "hex": "30548E"
+                },
+                {
+                    "name": "Dark Red",
+                    "hex": "855261"
+                },
+                {
+                    "name": "Desert Sand",
+                    "hex": "CEB69C"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "ASA-CF08",
+            "density": 1.094,
+            "weights": [
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                260,
+                280
+            ],
+            "bed_temp_range": [
+                90,
+                100
+            ],
+            "fill": "carbon fiber",
+            "finish": "matte",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PA612-CF15",
+            "density": 1.03,
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 168,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 1000,
+                    "spool_weight": 140,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                250,
+                300
+            ],
+            "bed_temp_range": [
+                25,
+                50
+            ],
+            "fill": "carbon fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "302E2F"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PET-CF17",
+            "density": 1.34,
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 190,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                270,
+                300
+            ],
+            "bed_temp_range": [
+                70,
+                80
+            ],
+            "fill": "carbon fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "302E2F"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PET-CF17",
+            "density": 1.34,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 140,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                270,
+                300
+            ],
+            "bed_temp_range": [
+                70,
+                80
+            ],
+            "fill": "carbon fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "312F2F"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PETG-CF08",
+            "density": 1.3,
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 190,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                240,
+                270
+            ],
+            "bed_temp_range": [
+                60,
+                70
+            ],
+            "fill": "carbon fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "302E2F"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PPS-CF10",
+            "density": 1.29,
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 190,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                310,
+                350
+            ],
+            "bed_temp_range": [
+                80,
+                90
+            ],
+            "fill": "carbon fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "302E2F"
+                }
+            ]
+        },
+        {
+            "name": "Fiberon™ {color_name}",
+            "material": "PPS-GF20",
+            "density": 1.36,
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 190,
+                    "spool_type": "cardboard"
+                },
+                {
+                    "weight": 3000,
+                    "spool_weight": 425,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                310,
+                350
+            ],
+            "bed_temp_range": [
+                80,
+                90
+            ],
+            "fill": "glass fiber",
+            "colors": [
+                {
+                    "name": "Grey",
+                    "hex": "75787B"
+                }
+            ]
+        },
+        {
+            "name": "HT {color_name}",
+            "material": "PLA-GF12",
+            "density": 1.337,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 140,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                210,
+                230
+            ],
+            "bed_temp_range": [
+                25,
+                60
+            ],
+            "fill": "glass fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "18191B"
+                },
+                {
+                    "name": "White",
+                    "hex": "EFF0EB"
+                },
+                {
+                    "name": "Grey",
+                    "hex": "91999F"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "084989"
+                },
+                {
+                    "name": "Army Green",
+                    "hex": "61583C"
+                },
+                {
+                    "name": "Power Tool Red",
+                    "hex": "CA4140"
+                },
+                {
+                    "name": "Power Tool Yellow",
+                    "hex": "F6B649"
+                },
+                {
+                    "name": "Power Tool Green",
+                    "hex": "CECF45"
+                },
+                {
+                    "name": "Power Tool Teal",
+                    "hex": "215966"
+                }
+            ]
+        },
+        {
+            "name": "PolyLite™ {color_name}",
+            "material": "PLA-CF",
+            "density": 1.29,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 140,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                210,
+                230
+            ],
+            "bed_temp_range": [
+                30,
+                70
+            ],
+            "fill": "carbon fiber",
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "302F31"
                 }
             ]
         },
