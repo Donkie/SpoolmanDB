@@ -184,14 +184,16 @@ pipx install check-jsonschema
 
 python3 scripts/format_filaments.py
 check-jsonschema --schemafile filaments.schema.json filaments/*
-python3 scripts/lint_filaments.py filaments/yourfile.json
+python3 scripts/lint_filaments.py --base origin/main filaments/yourfile.json
 python3 scripts/compile_filaments.py
 ```
 
 Formatting and all three validation commands have to pass; CI runs the same
 checks. The compile step catches what the schema can't, like duplicate IDs.
 The linter checks the conventions on this page, and also prints warnings that
-don't fail the build but are usually worth a look.
+don't fail the build but are usually worth a look. With `--base` it only checks
+the filaments you added or changed, so problems in existing entries of the
+same file won't hold up your PR.
 
 When you open the PR, a bot comments with every entry your change would add to
 Spoolman. Read it against the manufacturer's catalog before asking for review.
