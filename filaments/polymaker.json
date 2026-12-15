@@ -2481,6 +2481,49 @@
                 {
                     "name": "Gunmetal Grey",
                     "hex": "676B6A"
+                },
+                {
+            "name": "Polymaker™ PETG Translucent {color_name}",
+            "material": "PETG",
+            "density": 1.3,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 140.0,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                240,
+                260
+            ],
+            "bed_temp_range": [
+                60,
+                70
+            ],
+            "colors": [
+                {
+                    "name": "Clear",
+                    "hex": "F4FAFC",
+                    "translucent": true
+                },
+                {
+                    "name": "Translucent Red",
+                    "hex": "BE0017",
+                    "translucent": true
+                },
+                {
+                    "name": "Translucent Blue",
+                    "hex": "01062F",
+                    "translucent": true
+                },
+                {
+                    "name": "Translucent Green",
+                    "hex": "005F2F",
+                    "translucent": true
                 }
             ]
         }
