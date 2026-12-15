@@ -2,10 +2,14 @@
 
 Errors are things that are mechanically certain to be wrong and fail the build.
 Warnings are heuristics that need a human to judge; they never fail the build.
+
+With --base REF, filaments that are unchanged from REF are skipped, so a PR is
+only held to account for the filaments it adds or modifies.
 """
 
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -224,7 +228,23 @@ def check_numbers(rep, where, filament):
         )
 
 
-def lint_file(path: Path, keysets) -> Report:
+def canon(filament) -> str:
+    return json.dumps(filament, sort_keys=True)
+
+
+def unchanged_filaments(path: Path, base: str | None) -> set:
+    """The filaments of this file as they were at the git ref base."""
+    if not base:
+        return set()
+    shown = subprocess.run(
+        ["git", "show", f"{base}:{path.as_posix()}"], capture_output=True, text=True
+    )
+    if shown.returncode:  # a new file
+        return set()
+    return {canon(f) for f in json.loads(shown.stdout).get("filaments", [])}
+
+
+def lint_file(path: Path, keysets, base: str | None = None) -> Report:
     rep = Report()
     fil_keys, color_keys, weight_keys = keysets
 
@@ -243,7 +263,10 @@ def lint_file(path: Path, keysets) -> Report:
             f"consider {expected}.json",
         )
 
+    unchanged = unchanged_filaments(path, base)
     for i, filament in enumerate(data.get("filaments", [])):
+        if canon(filament) in unchanged:
+            continue
         where = f"{path.name} filaments[{i}]"
         check_keys(rep, where, filament, fil_keys, "filament")
         for j, color in enumerate(filament.get("colors", [])):
@@ -263,12 +286,16 @@ def lint_file(path: Path, keysets) -> Report:
 
 
 def main(argv):
-    paths = [Path(a) for a in argv[1:]] or sorted(FILAMENTS_DIR.glob("*.json"))
+    args = argv[1:]
+    base = None
+    if args[:1] == ["--base"]:
+        base, args = args[1], args[2:]
+    paths = [Path(a) for a in args] or sorted(FILAMENTS_DIR.glob("*.json"))
     keysets = allowed_keys(json.loads(SCHEMA.read_text(encoding="utf-8")))
 
     errors = warnings = 0
     for path in paths:
-        rep = lint_file(path, keysets)
+        rep = lint_file(path, keysets, base)
         errors += len(rep.errors)
         warnings += len(rep.warnings)
         for where, msg, hint in rep.errors:
