@@ -25,6 +25,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Check filament formatting
+        run: python3 scripts/format_filaments.py --check
+      - name: Test filament formatter
+        run: python3 scripts/test_format_filaments.py
       - name: Install pipx
         run: |
           python3 -m pip install --user pipx
@@ -36,8 +40,12 @@ jobs:
         run: check-jsonschema --schemafile materials.schema.json materials.json
       - name: Validate Filaments
         run: check-jsonschema --schemafile filaments.schema.json filaments/*
+      - name: Test filament compilation
+        run: python3 scripts/test_compile_filaments.py
       - name: Test the catalog preview script
         run: python3 scripts/test_preview_catalog.py
+      - name: Test filament name validation
+        run: python3 scripts/test_filament_names.py
       - name: Check for generated and editor files
         if: github.event_name == 'pull_request'
         run: |
