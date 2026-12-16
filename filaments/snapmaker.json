@@ -1304,6 +1304,96 @@
                     "hex": "FFED00"
                 }
             ]
+        },
+        {
+            "name": "Full Spectrum (Gray Edition) {color_name}",
+            "material": "PLA",
+            "density": 1.17,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 154
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp_range": [
+                25,
+                65
+            ],
+            "translucent": true,
+            "colors": [
+                {
+                    "name": "Semi-Translucent Cyan",
+                    "hex": "08ABFB",
+                    "transmission_distance": 5.5
+                },
+                {
+                    "name": "Semi-Translucent Magenta",
+                    "hex": "D93B90",
+                    "transmission_distance": 5.5
+                },
+                {
+                    "name": "Semi-Translucent Yellow",
+                    "hex": "F9ED3D",
+                    "transmission_distance": 9.5
+                },
+                {
+                    "name": "Semi-Translucent Gray",
+                    "hex": "9199A4",
+                    "transmission_distance": 6.5
+                }
+            ]
+        },
+        {
+            "name": "Full Spectrum (White Edition) {color_name}",
+            "material": "PLA",
+            "density": 1.238,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 154
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp_range": [
+                25,
+                70
+            ],
+            "translucent": true,
+            "colors": [
+                {
+                    "name": "Semi-Translucent Cyan",
+                    "hex": "00C3FF",
+                    "transmission_distance": 6.8
+                },
+                {
+                    "name": "Semi-Translucent Magenta",
+                    "hex": "F54399",
+                    "transmission_distance": 8
+                },
+                {
+                    "name": "Semi-Translucent Yellow",
+                    "hex": "FAE727",
+                    "transmission_distance": 13.5
+                },
+                {
+                    "name": "Semi-Translucent White",
+                    "hex": "F5F4F2",
+                    "transmission_distance": 9.7
+                }
+            ]
         }
     ]
 }
