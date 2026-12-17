@@ -761,7 +761,9 @@
             "density": 1.27,
             "weights": [
                 {
-                    "weight": 1000.0
+                    "weight": 1000.0,
+                    "spool_weight": 196,
+                    "spool_type": "plastic"
                 }
             ],
             "diameters": [
@@ -772,7 +774,151 @@
             "colors": [
                 {
                     "name": "Army Green",
-                    "hex": "013C02"
+                    "hex": "55593E"
+                },
+                {
+                    "name": "Black",
+                    "hex": "323336"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "509DD9"
+                },
+                {
+                    "name": "Fuchsia Pink",
+                    "hex": "ED3F98"
+                },
+                {
+                    "name": "Grass Green",
+                    "hex": "1CB121"
+                },
+                {
+                    "name": "Grey",
+                    "hex": "878F9A"
+                },
+                {
+                    "name": "Light Green",
+                    "hex": "81E642"
+                },
+                {
+                    "name": "Light Grey",
+                    "hex": "CDCDCD"
+                },
+                {
+                    "name": "Lila",
+                    "hex": "665ED0"
+                },
+                {
+                    "name": "Lipstick Red",
+                    "hex": "E80C22"
+                },
+                {
+                    "name": "Medium Grey",
+                    "hex": "C1C2B8"
+                },
+                {
+                    "name": "Metallic Red",
+                    "hex": "BD0F2C"
+                },
+                {
+                    "name": "Moon Light",
+                    "hex": "D6D6D6"
+                },
+                {
+                    "name": "Neon Lime",
+                    "hex": "C8F200"
+                },
+                {
+                    "name": "Neon Yellow",
+                    "hex": "FFED29"
+                },
+                {
+                    "name": "Orange",
+                    "hex": "F16108"
+                },
+                {
+                    "name": "Pastel Baby Blue",
+                    "hex": "8DDFED"
+                },
+                {
+                    "name": "Pastel Banana Yellow",
+                    "hex": "DDD692"
+                },
+                {
+                    "name": "Pastel Ice Cream Pink",
+                    "hex": "DBA6A6"
+                },
+                {
+                    "name": "Pastel Lavender",
+                    "hex": "BA9BC6"
+                },
+                {
+                    "name": "Pastel Mint Green",
+                    "hex": "D1F8EE"
+                },
+                {
+                    "name": "Pastel Peach",
+                    "hex": "CF877B"
+                },
+                {
+                    "name": "Pine Green",
+                    "hex": "234E18"
+                },
+                {
+                    "name": "Powder Blue",
+                    "hex": "A9CECD"
+                },
+                {
+                    "name": "Purple",
+                    "hex": "7E40B5"
+                },
+                {
+                    "name": "Raspberry Red",
+                    "hex": "F5184C"
+                },
+                {
+                    "name": "Royal Blue",
+                    "hex": "1541D1"
+                },
+                {
+                    "name": "Silver",
+                    "hex": "8B8787"
+                },
+                {
+                    "name": "Skin Cappuccino",
+                    "hex": "924F3D"
+                },
+                {
+                    "name": "Skin Espresso",
+                    "hex": "432820"
+                },
+                {
+                    "name": "Skin Latte",
+                    "hex": "E5B28A"
+                },
+                {
+                    "name": "Skin Macchiato",
+                    "hex": "70512E"
+                },
+                {
+                    "name": "Soft Beige",
+                    "hex": "9E836F"
+                },
+                {
+                    "name": "Tiger Orange",
+                    "hex": "EA010F"
+                },
+                {
+                    "name": "Turquoise Blue",
+                    "hex": "3ECCB9"
+                },
+                {
+                    "name": "White",
+                    "hex": "FDFFF7"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "F6E229"
                 }
             ]
         },
