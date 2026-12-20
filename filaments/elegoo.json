@@ -612,7 +612,7 @@
             ]
         },
         {
-            "name": "TPU 95A {color_name}",
+            "name": "{color_name}",
             "material": "TPU-95A",
             "density": 1.16,
             "weights": [
