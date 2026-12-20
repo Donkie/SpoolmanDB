@@ -1560,7 +1560,7 @@
                     "hex": "FFF13F"
                 },
                 {
-                    "name": "Purple",
+                    "name": "Purple (Lavender Purple)",
                     "hex": "685BC7"
                 },
                 {
@@ -1613,6 +1613,54 @@
                 {
                     "name": "Midnight",
                     "hex": "0B1F2D"
+                },
+                {
+                    "name": "Roasted Chestnut Black",
+                    "hex": "1D0E07"
+                },
+                {
+                    "name": "Midnight Black",
+                    "hex": "28334A"
+                },
+                {
+                    "name": "Ceramic White",
+                    "hex": "F4F9FF"
+                },
+                {
+                    "name": "Bone White",
+                    "hex": "EEE7D4"
+                },
+                {
+                    "name": "Beige",
+                    "hex": "F0E0D6"
+                },
+                {
+                    "name": "Magenta",
+                    "hex": "C52E79"
+                },
+                {
+                    "name": "Cyan",
+                    "hex": "00A3E0"
+                },
+                {
+                    "name": "Vivid Yellow",
+                    "hex": "EAC642"
+                },
+                {
+                    "name": "Orange (Sunny Orange)",
+                    "hex": "ED7334"
+                },
+                {
+                    "name": "Olive Green",
+                    "hex": "5A6D3D"
+                },
+                {
+                    "name": "Oak (Wood)",
+                    "hex": "C2B29A"
+                },
+                {
+                    "name": "Coffee Brown",
+                    "hex": "362111"
                 }
             ]
         },
