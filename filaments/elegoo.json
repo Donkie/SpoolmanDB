@@ -616,9 +616,15 @@
             "material": "TPU-95A",
             "density": 1.16,
             "weights": [
-                { "weight": 1000, "spool_weight": 165, "spool_type": "plastic" }
+                {
+                    "weight": 1000,
+                    "spool_weight": 165,
+                    "spool_type": "plastic"
+                }
             ],
-            "diameters": [1.75],
+            "diameters": [
+                1.75
+            ],
             "extruder_temp_range": [
                 220,
                 240
@@ -628,13 +634,35 @@
                 45
             ],
             "colors": [
-                { "name": "Black", "hex": "000000" },
-                { "name": "White", "hex": "ffffff" },
-                { "name": "Translucent", "hex": "fdfcf180", "translucent": true },
-                { "name": "Red", "hex": "ea140e" },
-                { "name": "Blue", "hex": "2240af" },
-                { "name": "Green", "hex": "00968f" },
-                { "name": "Grey", "hex": "5b6770" }
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "White",
+                    "hex": "ffffff"
+                },
+                {
+                    "name": "Translucent",
+                    "hex": "fdfcf180",
+                    "translucent": true
+                },
+                {
+                    "name": "Red",
+                    "hex": "ea140e"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "2240af"
+                },
+                {
+                    "name": "Green",
+                    "hex": "00968f"
+                },
+                {
+                    "name": "Grey",
+                    "hex": "5b6770"
+                }
             ]
         }
     ]
