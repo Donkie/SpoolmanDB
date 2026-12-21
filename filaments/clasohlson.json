@@ -6,13 +6,22 @@
             "material": "PLA",
             "density": 1.24,
             "weights": [
-                { "weight": 1000, "spool_weight": 107, "spool_type": "plastic" }
+                {
+                    "weight": 1000,
+                    "spool_weight": 107,
+                    "spool_type": "plastic"
+                }
             ],
-            "diameters": [1.75],
+            "diameters": [
+                1.75
+            ],
             "extruder_temp": 210,
             "bed_temp": 60,
             "colors": [
-                { "name": "Orange", "hex": "DD8223" }
+                {
+                    "name": "Orange",
+                    "hex": "DD8223"
+                }
             ]
         },
         {
@@ -20,13 +29,22 @@
             "material": "PLA",
             "density": 1.24,
             "weights": [
-                { "weight": 1000, "spool_weight": 107, "spool_type": "plastic" }
+                {
+                    "weight": 1000,
+                    "spool_weight": 107,
+                    "spool_type": "plastic"
+                }
             ],
-            "diameters": [1.75],
+            "diameters": [
+                1.75
+            ],
             "extruder_temp": 210,
             "bed_temp": 60,
             "colors": [
-                { "name": "Black", "hex": "FFFFFF" }
+                {
+                    "name": "Black",
+                    "hex": "FFFFFF"
+                }
             ]
         },
         {
@@ -34,13 +52,22 @@
             "material": "PLA",
             "density": 1.24,
             "weights": [
-                { "weight": 1000, "spool_weight": 107, "spool_type": "plastic" }
+                {
+                    "weight": 1000,
+                    "spool_weight": 107,
+                    "spool_type": "plastic"
+                }
             ],
-            "diameters": [1.75],
+            "diameters": [
+                1.75
+            ],
             "extruder_temp": 210,
             "bed_temp": 60,
             "colors": [
-                { "name": "Transparent", "hex": "FFFFFF00" }
+                {
+                    "name": "Transparent",
+                    "hex": "FFFFFF00"
+                }
             ]
         },
         {
@@ -48,13 +75,22 @@
             "material": "PLA",
             "density": 1.24,
             "weights": [
-                { "weight": 1000, "spool_weight": 105, "spool_type": "plastic" }
+                {
+                    "weight": 1000,
+                    "spool_weight": 105,
+                    "spool_type": "plastic"
+                }
             ],
-            "diameters": [1.75],
+            "diameters": [
+                1.75
+            ],
             "extruder_temp": 210,
             "bed_temp": 60,
             "colors": [
-                { "name": "Wood", "hex": "C7A071" }
+                {
+                    "name": "Wood",
+                    "hex": "C7A071"
+                }
             ]
         }
     ]
