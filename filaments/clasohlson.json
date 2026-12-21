@@ -14,7 +14,7 @@
             "colors": [
                 { "name": "Orange", "hex": "DD8223" }
             ]
-        }
+        },
         {
             "name": "Black 38-9247-1",
             "material": "PLA",
@@ -28,7 +28,7 @@
             "colors": [
                 { "name": "Black", "hex": "FFFFFF" }
             ]
-        }
+        },
         {
             "name": "Transparent 38-7986-7",
             "material": "PLA",
@@ -42,7 +42,7 @@
             "colors": [
                 { "name": "Transparent", "hex": "FFFFFF00" }
             ]
-        }
+        },
         {
             "name": "Wood 38-9249",
             "material": "PLA",
