@@ -1,0 +1,59 @@
+{
+    "manufacturer": "Clas Ohlson",
+    "filaments": [
+        {
+            "name": "{color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 107,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 210,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Black 38-9247-1",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Orange 38-7986-9",
+                    "hex": "DD8223"
+                },
+                {
+                    "name": "Transparent 38-7986-7",
+                    "hex": "CDC9BE"
+                }
+            ]
+        },
+        {
+            "name": "Wood",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 105,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 210,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Wood",
+                    "hex": "C7A071"
+                }
+            ]
+        }
+    ]
+}
