@@ -1394,6 +1394,53 @@
                     "transmission_distance": 9.7
                 }
             ]
+        },
+        {
+            "name": "Starlight (RFID) {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 154
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 230,
+            "bed_temp": 55,
+            "extruder_temp_range": [
+                190,
+                240
+            ],
+            "bed_temp_range": [
+                25,
+                70
+            ],
+            "pattern": "sparkle",
+            "colors": [
+                {
+                    "name": "Stellar Plum",
+                    "hex": "5D3754",
+                    "transmission_distance": 2.7
+                },
+                {
+                    "name": "Stellar Indigo",
+                    "hex": "13294B",
+                    "transmission_distance": 3.5
+                },
+                {
+                    "name": "Stellar Olive",
+                    "hex": "4E4934",
+                    "transmission_distance": 2.6
+                },
+                {
+                    "name": "Stellar Teal",
+                    "hex": "18332F",
+                    "transmission_distance": 3.1
+                }
+            ]
         }
     ]
 }
