@@ -438,6 +438,30 @@
                 }
             ]
         },
+           {
+            "name": "Silk {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 127,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 210,
+            "bed_temp": 60,
+            "finish": "glossy",
+            "colors": [
+                {
+                    "name": "Shiny Gold",
+                    "hex": "F2A900"
+                }
+            ]
+        },   
         {
             "name": "{color_name}",
             "material": "TPU",
