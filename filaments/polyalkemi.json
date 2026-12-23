@@ -1,0 +1,51 @@
+{
+    "manufacturer": "Polyalkemi",
+    "filaments": [
+        {
+            "name": "Polysmart {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 750,
+                    "spool_weight": 161,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 200,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "MYSTIC PURPLE",
+                    "hex": "523F7B"
+                }
+            ]
+        },
+        {
+            "name": "Matte {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 500,
+                    "spool_weight": 201,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 200,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Army Green",
+                    "hex": "767D3F"
+                }
+            ]
+        }
+    ]
+}
