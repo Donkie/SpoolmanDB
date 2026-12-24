@@ -50,7 +50,7 @@
             "colors": [
                 {
                     "name": "Beige",
-                    "hex": "EDE8D0"
+                    "hex": "F4E0B8"
                 },
                 {
                     "name": "Black",
@@ -58,27 +58,27 @@
                 },
                 {
                     "name": "Blue",
-                    "hex": "0000FF"
+                    "hex": "2240AF"
                 },
                 {
                     "name": "Brown",
-                    "hex": "743824"
+                    "hex": "9E6A4B"
                 },
                 {
                     "name": "Green",
-                    "hex": "2B9A84"
+                    "hex": "00B35F"
                 },
                 {
                     "name": "Grey",
-                    "hex": "828282"
+                    "hex": "8F949B"
                 },
                 {
                     "name": "Orange",
-                    "hex": "D0864C"
+                    "hex": "FD7C18"
                 },
                 {
                     "name": "Red",
-                    "hex": "FF0000"
+                    "hex": "EA140E"
                 },
                 {
                     "name": "Transparent",
@@ -90,7 +90,7 @@
                 },
                 {
                     "name": "Yellow",
-                    "hex": "DBFF80"
+                    "hex": "FBEC07"
                 }
             ]
         },
@@ -129,7 +129,7 @@
                 },
                 {
                     "name": "Pink",
-                    "hex": "f9b0bd"
+                    "hex": "f67599"
                 },
                 {
                     "name": "Red",
@@ -153,7 +153,7 @@
                 },
                 {
                     "name": "Green",
-                    "hex": "08e327"
+                    "hex": "00b35f"
                 },
                 {
                     "name": "Yellow",
