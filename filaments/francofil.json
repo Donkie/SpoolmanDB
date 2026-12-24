@@ -1,0 +1,80 @@
+{
+    "manufacturer": "Francofil",
+    "filaments": [
+        {
+            "name": "{color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "country_of_origin": "FR",
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 236,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 750,
+                    "spool_weight": 236,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp_range": [
+                40,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Yellow RAL 1018",
+                    "hex": "FECD1A"
+                },
+                {
+                    "name": "White",
+                    "hex": "F2EDE8"
+                },
+                {
+                    "name": "Virgin",
+                    "hex": "ECCFA8"
+                },
+                {
+                    "name": "Pistachio Green - RAL 6019",
+                    "hex": "8FB080"
+                },
+                {
+                    "name": "Grey RAL 7001",
+                    "hex": "97A3B1"
+                },
+                {
+                    "name": "Orange RAL 2003",
+                    "hex": "EF5D28"
+                },
+                {
+                    "name": "Pastel Blue - Le Glacier",
+                    "hex": "C5DBF6"
+                },
+                {
+                    "name": "Pastel Pink - Cotton Candy",
+                    "hex": "E5A9B6"
+                },
+                {
+                    "name": "Pastel Violet - Lilac",
+                    "hex": "A49DC6"
+                },
+                {
+                    "name": "Pastel Yellow - Lemon Meringue",
+                    "hex": "EAD779"
+                },
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                }
+            ]
+        }
+    ]
+}
