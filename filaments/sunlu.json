@@ -1257,6 +1257,89 @@
             ]
         },
         {
+            "name": "Silk {color_name}",
+            "material": "PLA+",
+            "density": 1.25,
+            "multi_color_direction": "longitudinal",
+            "finish": "glossy",
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 189,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                205,
+                235
+            ],
+            "bed_temp_range": [
+                50,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Rainbow-01",
+                    "hexes": [
+                        "C96BA8",
+                        "E76F8A",
+                        "F3CD02",
+                        "00965E",
+                        "06868E"
+                    ]
+                },
+                {
+                    "name": "Rainbow-02",
+                    "hexes": [
+                        "E0457B",
+                        "99D5EA",
+                        "417FC9",
+                        "784E90"
+                    ]
+                },
+                {
+                    "name": "Rainbow-03",
+                    "hexes": [
+                        "F5DAE9",
+                        "685BC7",
+                        "EB86CF",
+                        "EAB8E4"
+                    ]
+                },
+                {
+                    "name": "Rainbow-04",
+                    "hexes": [
+                        "62B5E5",
+                        "9BE198",
+                        "FDD086",
+                        "EB86CF",
+                        "9AD6EB"
+                    ]
+                },
+                {
+                    "name": "Rainbow-05",
+                    "hexes": [
+                        "FFA2B4",
+                        "FDD26E",
+                        "9CDBD9",
+                        "FFA38B"
+                    ]
+                },
+                {
+                    "name": "Rainbow-06",
+                    "hexes": [
+                        "5CA75E",
+                        "D5409E",
+                        "99D5EA",
+                        "288FC1"
+                    ]
+                }
+            ]
+        },
+        {
             "name": "Lite {color_name}",
             "material": "PLA",
             "density": 1.23,
@@ -1392,6 +1475,72 @@
             ]
         },
         {
+            "name": "Transparent {color_name}",
+            "material": "PLA",
+            "density": 1.22,
+            "multi_color_direction": "longitudinal",
+            "translucent": true,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 189,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                195,
+                220
+            ],
+            "bed_temp_range": [
+                50,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Rainbow-01",
+                    "hexes": [
+                        "7DA177",
+                        "0067B9",
+                        "87037B",
+                        "9E2A2B",
+                        "DC4405",
+                        "FF6900",
+                        "30B700"
+                    ]
+                },
+                {
+                    "name": "Rainbow-02",
+                    "hexes": [
+                        "A05EB5",
+                        "418FDE",
+                        "9A3324",
+                        "F8485E"
+                    ]
+                },
+                {
+                    "name": "Rainbow-03",
+                    "hexes": [
+                        "8A75D1",
+                        "F57EB6",
+                        "F8BED6"
+                    ]
+                },
+                {
+                    "name": "Rainbow-04",
+                    "hexes": [
+                        "B4458D",
+                        "F68D2E",
+                        "F2C75C",
+                        "6CC24A",
+                        "0092BC"
+                    ]
+                }
+            ]
+        },
+        {
             "name": "Anti-string {color_name}",
             "material": "PLA",
             "density": 1.23,
@@ -1507,6 +1656,70 @@
                     "name": "Clear",
                     "hex": "ffffffaa",
                     "translucent": true
+                }
+            ]
+        },
+        {
+            "name": "{color_name}",
+            "material": "PLA",
+            "density": 1.21,
+            "multi_color_direction": "longitudinal",
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 189,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                185,
+                225
+            ],
+            "bed_temp_range": [
+                50,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Rainbow-01",
+                    "hexes": [
+                        "A8627F",
+                        "DF484F",
+                        "FD823D",
+                        "F3C44C",
+                        "03878B"
+                    ]
+                },
+                {
+                    "name": "Rainbow-02",
+                    "hexes": [
+                        "02A9E1",
+                        "0047BB",
+                        "A5192E",
+                        "855991"
+                    ]
+                },
+                {
+                    "name": "Rainbow-03",
+                    "hexes": [
+                        "DFC9E8",
+                        "8966BD",
+                        "F99FC9",
+                        "EB6FBE",
+                        "6E3EA3"
+                    ]
+                },
+                {
+                    "name": "Rainbow-04",
+                    "hexes": [
+                        "EC86D0",
+                        "FFC03F",
+                        "80E1A7",
+                        "008AD8"
+                    ]
                 }
             ]
         },
