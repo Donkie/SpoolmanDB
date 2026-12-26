@@ -473,7 +473,7 @@
             "weights": [
                 {
                     "weight": 850.0,
-                    "spool_weight": 193.0,
+                    "spool_weight": 186.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -493,31 +493,47 @@
             "colors": [
                 {
                     "name": "Natural",
-                    "hex": "D6D6CB"
+                    "hex": "D6D6CD",
+                    "transmission_distance": 6.5
                 },
                 {
                     "name": "Lipstick Red",
-                    "hex": "D03036"
+                    "hex": "D02F37",
+                    "transmission_distance": 2
                 },
                 {
                     "name": "Signal White",
-                    "hex": "E3DFD7"
+                    "hex": "E3DFD9",
+                    "transmission_distance": 2.4
                 },
                 {
                     "name": "Prusa Orange",
-                    "hex": "F55927"
+                    "hex": "F55928",
+                    "transmission_distance": 4.4
                 },
                 {
                     "name": "Jet Black",
-                    "hex": "292824"
+                    "hex": "292824",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Prusa Galaxy Black",
-                    "hex": "3E413E"
+                    "hex": "3E413F",
+                    "transmission_distance": 0.1,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Sapphire Blue",
-                    "hex": "3B4467"
+                    "hex": "3B4468",
+                    "transmission_distance": 0.3
+                },
+                {
+                    "name": "Olive Green",
+                    "hex": "617512"
+                },
+                {
+                    "name": "Prusa Pro Green",
+                    "hex": "00FA9A"
                 }
             ]
         },
@@ -563,7 +579,7 @@
             "weights": [
                 {
                     "weight": 800.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 277.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -583,27 +599,34 @@
             "colors": [
                 {
                     "name": "Natural",
-                    "hex": "D6D6CB"
+                    "hex": "D6D6CD",
+                    "transmission_distance": 6.5
                 },
                 {
                     "name": "Lipstick Red",
-                    "hex": "D03036"
+                    "hex": "D02F37",
+                    "transmission_distance": 2
                 },
                 {
                     "name": "Signal White",
-                    "hex": "E3DFD7"
+                    "hex": "E3DFD9",
+                    "transmission_distance": 2.4
                 },
                 {
                     "name": "Prusa Orange",
-                    "hex": "F55927"
+                    "hex": "F55928",
+                    "transmission_distance": 4.4
                 },
                 {
                     "name": "Jet Black",
-                    "hex": "292824"
+                    "hex": "292824",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Prusa Galaxy Black",
-                    "hex": "3E413E"
+                    "hex": "3E413F",
+                    "transmission_distance": 0.1,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Prusa Pro Green",
@@ -611,11 +634,16 @@
                 },
                 {
                     "name": "Sapphire Blue",
-                    "hex": "3B4467"
+                    "hex": "3B4468",
+                    "transmission_distance": 0.3
                 },
                 {
                     "name": "Olive Green",
                     "hex": "617512"
+                },
+                {
+                    "name": "Light Grey",
+                    "hex": "D4D1CF"
                 }
             ]
         },
