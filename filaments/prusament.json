@@ -2976,13 +2976,13 @@
             ]
         },
         {
-            "name": "1010 {color_name} (NFC)",
+            "name": "1010 {color_name}",
             "material": "PEI",
             "density": 1.27,
             "weights": [
                 {
                     "weight": 500.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 203.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -3002,7 +3002,69 @@
             "colors": [
                 {
                     "name": "Natural",
-                    "hex": "FFFFFF"
+                    "hex": "E8CA51"
+                }
+            ]
+        },
+        {
+            "name": "1010 {color_name} (NFC)",
+            "material": "PEI",
+            "density": 1.27,
+            "weights": [
+                {
+                    "weight": 500.0,
+                    "spool_weight": 283.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 410,
+            "extruder_temp_range": [
+                400,
+                420
+            ],
+            "bed_temp": 150,
+            "bed_temp_range": [
+                140,
+                160
+            ],
+            "colors": [
+                {
+                    "name": "Natural",
+                    "hex": "E8CA51"
+                }
+            ]
+        },
+        {
+            "name": "1010 Space Grade {color_name} (NFC)",
+            "material": "PEI",
+            "density": 1.27,
+            "weights": [
+                {
+                    "weight": 500.0,
+                    "spool_weight": 283.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 410,
+            "extruder_temp_range": [
+                400,
+                420
+            ],
+            "bed_temp": 150,
+            "bed_temp_range": [
+                140,
+                160
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
                 }
             ]
         }
