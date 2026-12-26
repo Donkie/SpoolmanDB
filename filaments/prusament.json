@@ -626,7 +626,7 @@
             "weights": [
                 {
                     "weight": 1000.0,
-                    "spool_weight": 193.0,
+                    "spool_weight": 186.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -646,84 +646,147 @@
             "colors": [
                 {
                     "name": "Prusa Galaxy Black",
-                    "hex": "3D3E3C"
+                    "hex": "4B4545",
+                    "transmission_distance": 0.2,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Galaxy Silver",
-                    "hex": "999A9F"
+                    "hex": "A4A0A3",
+                    "transmission_distance": 6.4,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Lipstick Red",
-                    "hex": "D03036"
+                    "hex": "C20019",
+                    "transmission_distance": 3.3
                 },
                 {
                     "name": "Azure Blue",
-                    "hex": "0682AC"
+                    "hex": "008FBE",
+                    "transmission_distance": 5.5
                 },
                 {
                     "name": "Pearl Mouse",
-                    "hex": "A49D8D"
+                    "hex": "968D80",
+                    "transmission_distance": 2.3
                 },
                 {
                     "name": "Vanilla White",
-                    "hex": "D9D4C4"
+                    "hex": "E1D3C3",
+                    "transmission_distance": 7.1
                 },
                 {
                     "name": "Gentleman's Grey",
-                    "hex": "354046"
+                    "hex": "294748",
+                    "transmission_distance": 0.3
                 },
                 {
                     "name": "Army Green",
-                    "hex": "5E6344"
+                    "hex": "524F2F",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Galaxy Purple",
-                    "hex": "0F0939"
+                    "hex": "563B7C",
+                    "transmission_distance": 4.7,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Jet Black",
-                    "hex": "24292A"
+                    "hex": "222F2E",
+                    "transmission_distance": 0.3
                 },
                 {
                     "name": "Opal Green",
-                    "hex": "075B49"
+                    "hex": "005D48",
+                    "transmission_distance": 4,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Prusa Orange",
-                    "hex": "FE6E31"
+                    "hex": "FF7041",
+                    "transmission_distance": 6.6
                 },
                 {
                     "name": "Pineapple Yellow",
-                    "hex": "EFD006"
+                    "hex": "EABD00",
+                    "transmission_distance": 7.6
                 },
                 {
                     "name": "Gravity Grey",
-                    "hex": "9FA4A7"
+                    "hex": "A9A9B0",
+                    "transmission_distance": 0.7
                 },
                 {
                     "name": "Simply Green",
-                    "hex": "70A640"
+                    "hex": "6FA02D",
+                    "transmission_distance": 3
                 },
                 {
                     "name": "Marble Grey",
-                    "hex": "B0B4B4"
+                    "hex": "C2C2C5",
+                    "transmission_distance": 3.5,
+                    "pattern": "marble"
                 },
                 {
                     "name": "Galaxy Green",
-                    "hex": "426639"
+                    "hex": "334728",
+                    "transmission_distance": 3.2,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Pristine White",
-                    "hex": "E6EAED"
+                    "hex": "E9E7E4",
+                    "transmission_distance": 5.1
                 },
                 {
                     "name": "Natural",
-                    "hex": "DFDFD3DD",
+                    "hex": "BDA096",
                     "translucent": true
                 },
                 {
                     "name": "Galaxy Red",
-                    "hex": "DE0D0D"
+                    "hex": "8D2129",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Anthracite Grey",
+                    "hex": "3C474A"
+                },
+                {
+                    "name": "Blood Red",
+                    "hex": "83242E"
+                },
+                {
+                    "name": "Chalky Blue",
+                    "hex": "729EBA"
+                },
+                {
+                    "name": "Premium Mystic Brown",
+                    "hex": "582C2F",
+                    "transmission_distance": 1.8
+                },
+                {
+                    "name": "Premium Mystic Green",
+                    "hex": "5F5D3D",
+                    "transmission_distance": 1
+                },
+                {
+                    "name": "Noctua Beige",
+                    "hex": "F0D6BF"
+                },
+                {
+                    "name": "Noctua Brown",
+                    "hex": "75483D"
+                },
+                {
+                    "name": "Pistachio Green",
+                    "hex": "9BB085"
+                },
+                {
+                    "name": "Prusa Pro Green",
+                    "hex": "00CC8C"
                 }
             ]
         },
@@ -754,19 +817,55 @@
             "colors": [
                 {
                     "name": "Prusa Galaxy Black",
-                    "hex": "3D3E3C"
+                    "hex": "4B4545",
+                    "transmission_distance": 0.2,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Gentleman's Grey",
-                    "hex": "354046"
+                    "hex": "294748",
+                    "transmission_distance": 0.3
                 },
                 {
                     "name": "Army Green",
-                    "hex": "5E6344"
+                    "hex": "524F2F",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Prusa Orange",
-                    "hex": "FE6E31"
+                    "hex": "FF7041",
+                    "transmission_distance": 6.6
+                },
+                {
+                    "name": "Azure Blue",
+                    "hex": "008FBE",
+                    "transmission_distance": 5.5
+                },
+                {
+                    "name": "Galaxy Purple",
+                    "hex": "563B7C",
+                    "transmission_distance": 4.7,
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Gravity Grey",
+                    "hex": "A9A9B0",
+                    "transmission_distance": 0.7
+                },
+                {
+                    "name": "Jet Black",
+                    "hex": "222F2E",
+                    "transmission_distance": 0.3
+                },
+                {
+                    "name": "Lipstick Red",
+                    "hex": "C20019",
+                    "transmission_distance": 3.3
+                },
+                {
+                    "name": "Pristine White",
+                    "hex": "E9E7E4",
+                    "transmission_distance": 5.1
                 }
             ]
         },
@@ -777,7 +876,7 @@
             "weights": [
                 {
                     "weight": 1000.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 277.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -791,126 +890,170 @@
             ],
             "bed_temp": 50,
             "bed_temp_range": [
-                50,
+                40,
                 60
             ],
             "colors": [
                 {
                     "name": "Prusa Galaxy Black",
-                    "hex": "3D3E3C"
+                    "hex": "4B4545",
+                    "transmission_distance": 0.2,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Galaxy Silver",
-                    "hex": "999A9F"
+                    "hex": "A4A0A3",
+                    "transmission_distance": 6.4,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Lipstick Red",
-                    "hex": "D03036"
+                    "hex": "C20019",
+                    "transmission_distance": 3.3
                 },
                 {
                     "name": "Azure Blue",
-                    "hex": "0682AC"
+                    "hex": "008FBE",
+                    "transmission_distance": 5.5
                 },
                 {
                     "name": "Pearl Mouse",
-                    "hex": "A49D8D"
+                    "hex": "968D80",
+                    "transmission_distance": 2.3
                 },
                 {
                     "name": "Vanilla White",
-                    "hex": "D9D4C4"
+                    "hex": "E1D3C3",
+                    "transmission_distance": 7.1
                 },
                 {
                     "name": "Gentleman's Grey",
-                    "hex": "354046"
+                    "hex": "294748",
+                    "transmission_distance": 0.3
                 },
                 {
                     "name": "Army Green",
-                    "hex": "5E6344"
+                    "hex": "524F2F",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Galaxy Purple",
-                    "hex": "0F0939"
+                    "hex": "563B7C",
+                    "transmission_distance": 4.7,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Jet Black",
-                    "hex": "24292A"
+                    "hex": "222F2E",
+                    "transmission_distance": 0.3
                 },
                 {
                     "name": "Opal Green",
-                    "hex": "075B49"
+                    "hex": "005D48",
+                    "transmission_distance": 4,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Prusa Orange",
-                    "hex": "FE6E31"
+                    "hex": "FF7041",
+                    "transmission_distance": 6.6
                 },
                 {
                     "name": "Pineapple Yellow",
-                    "hex": "EFD006"
+                    "hex": "EABD00",
+                    "transmission_distance": 7.6
                 },
                 {
                     "name": "Gravity Grey",
-                    "hex": "9FA4A7"
+                    "hex": "A9A9B0",
+                    "transmission_distance": 0.7
                 },
                 {
                     "name": "Simply Green",
-                    "hex": "70A640"
+                    "hex": "6FA02D",
+                    "transmission_distance": 3
                 },
                 {
                     "name": "Marble Grey",
-                    "hex": "B0B4B4"
+                    "hex": "C2C2C5",
+                    "transmission_distance": 3.5,
+                    "pattern": "marble"
                 },
                 {
                     "name": "Galaxy Green",
-                    "hex": "426639"
+                    "hex": "334728",
+                    "transmission_distance": 3.2,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Pristine White",
-                    "hex": "E6EAED"
+                    "hex": "E9E7E4",
+                    "transmission_distance": 5.1
                 },
                 {
                     "name": "Natural",
-                    "hex": "DFDFD3DD",
+                    "hex": "BDA096",
                     "translucent": true
                 },
                 {
                     "name": "Galaxy Red",
-                    "hex": "DE0D0D"
+                    "hex": "8D2129",
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Anthracite Grey",
-                    "hex": "3F4647"
+                    "hex": "3C474A"
                 },
                 {
                     "name": "Blood Red",
-                    "hex": "990303"
+                    "hex": "83242E"
                 },
                 {
                     "name": "Chalky Blue",
-                    "hex": "6F9AAA"
+                    "hex": "729EBA"
                 },
                 {
                     "name": "Noctua Beige",
-                    "hex": "E7CEB4"
+                    "hex": "F0D6BF"
                 },
                 {
                     "name": "Noctua Brown",
-                    "hex": "653525"
+                    "hex": "75483D"
                 },
                 {
                     "name": "Pistachio Green",
-                    "hex": "93A683"
+                    "hex": "9BB085"
                 },
                 {
                     "name": "Prusa Pro Green",
-                    "hex": "00C389"
+                    "hex": "00CC8C"
                 },
                 {
                     "name": "Premium Mystic Brown",
-                    "hex": "482E31"
+                    "hex": "582C2F",
+                    "transmission_distance": 1.8
                 },
                 {
                     "name": "Premium Mystic Green",
-                    "hex": "555845"
+                    "hex": "5F5D3D",
+                    "transmission_distance": 1
+                },
+                {
+                    "name": "Anniversary LE 2025",
+                    "hex": "E35102",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Electric Green",
+                    "hex": "A1F0B9"
+                },
+                {
+                    "name": "Emerald Green",
+                    "hex": "006441"
+                },
+                {
+                    "name": "Sakura Pink",
+                    "hex": "FCD9E5"
                 }
             ]
         },
@@ -921,7 +1064,7 @@
             "weights": [
                 {
                     "weight": 2000.0,
-                    "spool_weight": 370.0,
+                    "spool_weight": 408.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -935,45 +1078,56 @@
             ],
             "bed_temp": 50,
             "bed_temp_range": [
-                50,
+                40,
                 60
             ],
             "colors": [
                 {
                     "name": "Prusa Galaxy Black",
-                    "hex": "3D3E3C"
+                    "hex": "4B4545",
+                    "transmission_distance": 0.2,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Lipstick Red",
-                    "hex": "D03036"
+                    "hex": "C20019",
+                    "transmission_distance": 3.3
                 },
                 {
                     "name": "Army Green",
-                    "hex": "5E6344"
+                    "hex": "524F2F",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Galaxy Purple",
-                    "hex": "0F0939"
+                    "hex": "563B7C",
+                    "transmission_distance": 4.7,
+                    "pattern": "sparkle"
                 },
                 {
                     "name": "Azure Blue",
-                    "hex": "0682AC"
+                    "hex": "008FBE",
+                    "transmission_distance": 5.5
                 },
                 {
                     "name": "Pristine White",
-                    "hex": "E6EAED"
+                    "hex": "E9E7E4",
+                    "transmission_distance": 5.1
                 },
                 {
                     "name": "Gravity Grey",
-                    "hex": "9FA4A7"
+                    "hex": "A9A9B0",
+                    "transmission_distance": 0.7
                 },
                 {
                     "name": "Jet Black",
-                    "hex": "24292A"
+                    "hex": "222F2E",
+                    "transmission_distance": 0.3
                 },
                 {
                     "name": "Prusa Orange",
-                    "hex": "FE6E31"
+                    "hex": "FF7041",
+                    "transmission_distance": 6.6
                 }
             ]
         },
@@ -984,7 +1138,7 @@
             "weights": [
                 {
                     "weight": 970.0,
-                    "spool_weight": 193.0,
+                    "spool_weight": 186.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -998,37 +1152,45 @@
             ],
             "bed_temp": 50,
             "bed_temp_range": [
-                50,
+                40,
                 60
             ],
+            "finish": "glossy",
             "colors": [
                 {
                     "name": "Lime Green",
-                    "hex": "A7B852"
+                    "hex": "9EB426",
+                    "transmission_distance": 3.5
                 },
                 {
                     "name": "Ms. Pink",
-                    "hex": "E34A93"
+                    "hex": "FF36AC",
+                    "transmission_distance": 4.1
                 },
                 {
                     "name": "My Silverness",
-                    "hex": "AEB8C0"
+                    "hex": "8894A3",
+                    "transmission_distance": 1.0
                 },
                 {
                     "name": "Oh My Gold",
-                    "hex": "CE9F2D"
+                    "hex": "DAA900",
+                    "transmission_distance": 4.1
                 },
                 {
                     "name": "Pearl White",
-                    "hex": "D0D7D6"
+                    "hex": "D1D8DF",
+                    "transmission_distance": 5.4
                 },
                 {
                     "name": "Royal Blue",
-                    "hex": "04518E"
+                    "hex": "0065AA",
+                    "transmission_distance": 0.8
                 },
                 {
                     "name": "Viva La Bronze",
-                    "hex": "B38E3E"
+                    "hex": "BC8624",
+                    "transmission_distance": 1.9
                 }
             ]
         },
@@ -1039,7 +1201,7 @@
             "weights": [
                 {
                     "weight": 1000.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 277.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -1053,48 +1215,60 @@
             ],
             "bed_temp": 50,
             "bed_temp_range": [
-                50,
+                40,
                 60
             ],
+            "finish": "glossy",
             "colors": [
                 {
                     "name": "Lime Green",
-                    "hex": "A7B852"
+                    "hex": "9EB426",
+                    "transmission_distance": 3.5
                 },
                 {
                     "name": "Ms. Pink",
-                    "hex": "E34A93"
+                    "hex": "FF36AC",
+                    "transmission_distance": 4.1
                 },
                 {
                     "name": "My Silverness",
-                    "hex": "AEB8C0"
+                    "hex": "8894A3",
+                    "transmission_distance": 1.0
                 },
                 {
                     "name": "Oh My Gold",
-                    "hex": "CE9F2D"
+                    "hex": "DAA900",
+                    "transmission_distance": 4.1
                 },
                 {
                     "name": "Pearl White",
-                    "hex": "D0D7D6"
+                    "hex": "D1D8DF",
+                    "transmission_distance": 5.4
                 },
                 {
                     "name": "Royal Blue",
-                    "hex": "04518E"
+                    "hex": "0065AA",
+                    "transmission_distance": 0.8
                 },
                 {
                     "name": "Viva La Bronze",
-                    "hex": "B38E3E"
+                    "hex": "BC8624",
+                    "transmission_distance": 1.9
+                },
+                {
+                    "name": "Coppercabana",
+                    "hex": "AE7F69"
                 }
             ]
         },
         {
-            "name": "{color_name} (NFC)",
+            "name": "CMYK {color_name} (NFC)",
             "material": "PLA",
             "density": 1.24,
             "weights": [
                 {
-                    "weight": 2000.0,
-                    "spool_weight": 370.0,
+                    "weight": 1000.0,
+                    "spool_weight": 277.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -1108,24 +1282,221 @@
             ],
             "bed_temp": 50,
             "bed_temp_range": [
-                50,
+                40,
                 60
             ],
             "colors": [
                 {
-                    "name": "Recycled",
-                    "hex": "0D210C"
+                    "name": "Cyan",
+                    "hex": "00ACD6"
+                },
+                {
+                    "name": "Magenta",
+                    "hex": "D64487"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FFDE00"
                 }
             ]
         },
         {
-            "name": "rPLA {color_name} (NFC)",
+            "name": "ColorMix {color_name} (NFC)",
             "material": "PLA",
             "density": 1.24,
             "weights": [
                 {
                     "weight": 1000.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 277.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 215,
+            "extruder_temp_range": [
+                205,
+                225
+            ],
+            "bed_temp": 50,
+            "bed_temp_range": [
+                40,
+                60
+            ],
+            "translucent": true,
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "544F4D"
+                },
+                {
+                    "name": "Cyan",
+                    "hex": "00AED5"
+                },
+                {
+                    "name": "Gold Glitter",
+                    "hex": "DDCAA9",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Magenta",
+                    "hex": "D25B96"
+                },
+                {
+                    "name": "Silver Glitter",
+                    "hex": "A4A09F",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "White",
+                    "hex": "F1E8DD"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FFCE02"
+                }
+            ]
+        },
+        {
+            "name": "High Speed {color_name} (NFC)",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 277.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 210,
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp": 50,
+            "bed_temp_range": [
+                40,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Gravity Grey",
+                    "hex": "A5A5AC"
+                },
+                {
+                    "name": "Lipstick Red",
+                    "hex": "FF0000"
+                },
+                {
+                    "name": "Pristine White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Prusa Galaxy Black",
+                    "hex": "292929",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Prusa Orange",
+                    "hex": "FF6600"
+                }
+            ]
+        },
+        {
+            "name": "Lightweight {color_name} (NFC)",
+            "material": "PLA",
+            "density": 1.18,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 277.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 230,
+            "extruder_temp_range": [
+                215,
+                235
+            ],
+            "bed_temp": 50,
+            "bed_temp_range": [
+                50,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Army Green",
+                    "hex": "524F2F",
+                    "finish": "matte"
+                },
+                {
+                    "name": "Chocolate Brown",
+                    "hex": "4C2D17",
+                    "finish": "matte"
+                },
+                {
+                    "name": "Coral Orange",
+                    "hex": "FF7041",
+                    "finish": "matte"
+                },
+                {
+                    "name": "Galaxy Black",
+                    "hex": "4B4545",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Natural",
+                    "hex": "F9F8F6",
+                    "finish": "matte"
+                }
+            ]
+        },
+        {
+            "name": "{color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 2000.0,
+                    "spool_weight": 219.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 215,
+            "extruder_temp_range": [
+                205,
+                225
+            ],
+            "bed_temp": 50,
+            "bed_temp_range": [
+                40,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Recycled",
+                    "hex": "556D5A"
+                }
+            ]
+        },
+        {
+            "name": "rPLA {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 186.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -1139,25 +1510,161 @@
             ],
             "bed_temp": 50,
             "bed_temp_range": [
-                50,
+                40,
                 60
             ],
             "colors": [
                 {
                     "name": "Risotto Pigment",
-                    "hex": "CCC9BF"
+                    "hex": "CCC9C0",
+                    "transmission_distance": 11.0
                 },
                 {
                     "name": "Algae Pigment",
-                    "hex": "674B41"
-                },
+                    "hex": "674B42",
+                    "transmission_distance": 4.2
+                }
+            ]
+        },
+        {
+            "name": "rPLA {color_name}",
+            "material": "PLA",
+            "density": 1.16,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 186.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 205,
+            "extruder_temp_range": [
+                195,
+                215
+            ],
+            "bed_temp": 50,
+            "bed_temp_range": [
+                40,
+                60
+            ],
+            "colors": [
                 {
                     "name": "Wine Pigment",
-                    "hex": "5E493F"
+                    "hex": "5E4940",
+                    "transmission_distance": 2.8
                 },
                 {
                     "name": "Corn Pigment",
-                    "hex": "B37B46"
+                    "hex": "B37B47",
+                    "transmission_distance": 6.2
+                }
+            ]
+        },
+        {
+            "name": "{color_name} (NFC)",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 2000.0,
+                    "spool_weight": 408.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 215,
+            "extruder_temp_range": [
+                205,
+                225
+            ],
+            "bed_temp": 50,
+            "bed_temp_range": [
+                40,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Recycled",
+                    "hex": "556D5A"
+                }
+            ]
+        },
+        {
+            "name": "rPLA {color_name} (NFC)",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 277.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 205,
+            "extruder_temp_range": [
+                195,
+                215
+            ],
+            "bed_temp": 50,
+            "bed_temp_range": [
+                40,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Risotto Pigment",
+                    "hex": "CCC9C0",
+                    "transmission_distance": 11.0
+                },
+                {
+                    "name": "Algae Pigment",
+                    "hex": "674B42",
+                    "transmission_distance": 4.2
+                }
+            ]
+        },
+        {
+            "name": "rPLA {color_name} (NFC)",
+            "material": "PLA",
+            "density": 1.16,
+            "weights": [
+                {
+                    "weight": 1000.0,
+                    "spool_weight": 277.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 205,
+            "extruder_temp_range": [
+                195,
+                215
+            ],
+            "bed_temp": 50,
+            "bed_temp_range": [
+                40,
+                60
+            ],
+            "colors": [
+                {
+                    "name": "Wine Pigment",
+                    "hex": "5E4940",
+                    "transmission_distance": 2.8
+                },
+                {
+                    "name": "Corn Pigment",
+                    "hex": "B37B47",
+                    "transmission_distance": 6.2
                 }
             ]
         },
