@@ -319,15 +319,18 @@
             "colors": [
                 {
                     "name": "Jet Black",
-                    "hex": "24292A"
+                    "hex": "24292A",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Natural",
-                    "hex": "DFDFD1"
+                    "hex": "DFDFD3",
+                    "transmission_distance": 11.3
                 },
                 {
                     "name": "Urban Grey",
-                    "hex": "999595"
+                    "hex": "999596",
+                    "transmission_distance": 0.5
                 }
             ]
         },
@@ -358,23 +361,27 @@
             "colors": [
                 {
                     "name": "Jet Black",
-                    "hex": "24292A"
+                    "hex": "24292A",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Natural",
-                    "hex": "DFDFD1"
+                    "hex": "DFDFD3",
+                    "transmission_distance": 11.3
                 },
                 {
                     "name": "Prusa Orange",
-                    "hex": "EA5E19"
+                    "hex": "EA5E1A",
+                    "transmission_distance": 6.4
                 },
                 {
                     "name": "Prusa Pro Green",
-                    "hex": "5AECCB"
+                    "hex": "00FA9A"
                 },
                 {
                     "name": "Urban Grey",
-                    "hex": "999595"
+                    "hex": "999596",
+                    "transmission_distance": 0.5
                 }
             ]
         },
@@ -2415,7 +2422,7 @@
             "weights": [
                 {
                     "weight": 900.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 277.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -2435,27 +2442,31 @@
             "colors": [
                 {
                     "name": "Jet Black",
-                    "hex": "24292A"
+                    "hex": "24292A",
+                    "transmission_distance": 0.4
                 },
                 {
                     "name": "Light Grey",
-                    "hex": "AEB0AE"
+                    "hex": "D7D7D7"
                 },
                 {
                     "name": "Natural",
-                    "hex": "DFDFD1"
+                    "hex": "DFDFD3",
+                    "transmission_distance": 11.3
                 },
                 {
                     "name": "Prusa Orange",
-                    "hex": "EA5E19"
+                    "hex": "EA5E1A",
+                    "transmission_distance": 6.4
                 },
                 {
                     "name": "Prusa Pro Green",
-                    "hex": "5AECCB"
+                    "hex": "00FA9A"
                 },
                 {
                     "name": "Urban Grey",
-                    "hex": "999595"
+                    "hex": "999596",
+                    "transmission_distance": 0.5
                 }
             ]
         },
@@ -2466,7 +2477,7 @@
             "weights": [
                 {
                     "weight": 2000.0,
-                    "spool_weight": 370.0,
+                    "spool_weight": 408.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -2486,7 +2497,8 @@
             "colors": [
                 {
                     "name": "Jet Black",
-                    "hex": "24292A"
+                    "hex": "24292A",
+                    "transmission_distance": 0.4
                 }
             ]
         },
