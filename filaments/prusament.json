@@ -2679,6 +2679,37 @@
             ]
         },
         {
+            "name": "{color_name}",
+            "material": "PP-CF",
+            "density": 0.91,
+            "weights": [
+                {
+                    "weight": 650.0,
+                    "spool_weight": 186.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 270,
+            "extruder_temp_range": [
+                260,
+                280
+            ],
+            "bed_temp": 85,
+            "bed_temp_range": [
+                75,
+                95
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "292929"
+                }
+            ]
+        },
+        {
             "name": "{color_name} (NFC)",
             "material": "PA11-CF",
             "density": 1.11,
@@ -2716,7 +2747,7 @@
             "weights": [
                 {
                     "weight": 650.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 277.0,
                     "spool_type": "plastic"
                 }
             ],
