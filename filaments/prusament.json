@@ -268,7 +268,12 @@
             "weights": [
                 {
                     "weight": 800.0,
-                    "spool_weight": 200.0,
+                    "spool_weight": 186.0,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 2000.0,
+                    "spool_weight": 219.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -288,7 +293,8 @@
             "colors": [
                 {
                     "name": "Black",
-                    "hex": "262727"
+                    "hex": "262727",
+                    "transmission_distance": 0.1
                 }
             ]
         },
@@ -2503,13 +2509,50 @@
             ]
         },
         {
-            "name": "Space Grade {color_name} (NFC)",
+            "name": "Blend {color_name} (NFC)",
+            "material": "PC-CF",
+            "density": 1.22,
+            "weights": [
+                {
+                    "weight": 800.0,
+                    "spool_weight": 277.0,
+                    "spool_type": "plastic"
+                },
+                {
+                    "weight": 2000.0,
+                    "spool_weight": 408.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 285,
+            "extruder_temp_range": [
+                275,
+                295
+            ],
+            "bed_temp": 110,
+            "bed_temp_range": [
+                100,
+                120
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "262727",
+                    "transmission_distance": 0.1
+                }
+            ]
+        },
+        {
+            "name": "Space Grade {color_name}",
             "material": "PC-CF",
             "density": 1.21,
             "weights": [
                 {
                     "weight": 850.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 186.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -2524,7 +2567,38 @@
             "bed_temp": 120,
             "bed_temp_range": [
                 110,
-                120
+                130
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                }
+            ]
+        },
+        {
+            "name": "Space Grade {color_name} (NFC)",
+            "material": "PC-CF",
+            "density": 1.21,
+            "weights": [
+                {
+                    "weight": 850.0,
+                    "spool_weight": 277.0,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 290,
+            "extruder_temp_range": [
+                280,
+                300
+            ],
+            "bed_temp": 120,
+            "bed_temp_range": [
+                110,
+                130
             ],
             "colors": [
                 {
