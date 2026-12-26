@@ -398,7 +398,7 @@
             "weights": [
                 {
                     "weight": 500.0,
-                    "spool_weight": 220.0,
+                    "spool_weight": 186.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -407,7 +407,7 @@
             ],
             "extruder_temp": 230,
             "extruder_temp_range": [
-                230,
+                220,
                 240
             ],
             "bed_temp": 65,
@@ -2840,11 +2840,11 @@
         {
             "name": "{color_name} (NFC)",
             "material": "TPU-95A",
-            "density": 1.23,
+            "density": 1.25,
             "weights": [
                 {
                     "weight": 500.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 277.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -2865,6 +2865,27 @@
                 {
                     "name": "Jet Black",
                     "hex": "232323"
+                },
+                {
+                    "name": "Lipstick Red",
+                    "hex": "FF0000"
+                },
+                {
+                    "name": "Natural",
+                    "hex": "F9F3E5"
+                },
+                {
+                    "name": "Prusa Galaxy Black",
+                    "hex": "292929",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Ultramarine Blue",
+                    "hex": "1A0076"
+                },
+                {
+                    "name": "Urban Grey",
+                    "hex": "656D73"
                 }
             ]
         },
