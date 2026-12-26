@@ -429,7 +429,7 @@
             "weights": [
                 {
                     "weight": 500.0,
-                    "spool_weight": 193.0,
+                    "spool_weight": 186.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -449,32 +449,32 @@
             "colors": [
                 {
                     "name": "Dark Blue Transparent",
-                    "hex": "0A4DA5",
+                    "hex": "2941BD",
                     "translucent": true
                 },
                 {
                     "name": "Bright Green Transparent",
-                    "hex": "96D35F",
+                    "hex": "51CC00",
                     "translucent": true
                 },
                 {
                     "name": "Prusa Orange Transparent",
-                    "hex": "FFF38A",
+                    "hex": "FF6600",
                     "translucent": true
                 },
                 {
                     "name": "Smoky Black Transparent",
-                    "hex": "ADADAD",
+                    "hex": "7B7B7B",
                     "translucent": true
                 },
                 {
                     "name": "Light Yellow Transparent",
-                    "hex": "FFFFEC",
+                    "hex": "F6FB38",
                     "translucent": true
                 },
                 {
                     "name": "Natural Transparent",
-                    "hex": "DFDFD3",
+                    "hex": "FFFFFF",
                     "translucent": true
                 }
             ]
@@ -2367,11 +2367,11 @@
         {
             "name": "{color_name} (NFC)",
             "material": "PVB",
-            "density": 1.09,
+            "density": 1.1,
             "weights": [
                 {
                     "weight": 500.0,
-                    "spool_weight": 278.0,
+                    "spool_weight": 277.0,
                     "spool_type": "plastic"
                 }
             ],
@@ -2391,32 +2391,32 @@
             "colors": [
                 {
                     "name": "Bright Green Transparent",
-                    "hex": "96D35F",
+                    "hex": "51CC00",
                     "translucent": true
                 },
                 {
                     "name": "Dark Blue Transparent",
-                    "hex": "0A4DA5",
+                    "hex": "2941BD",
                     "translucent": true
                 },
                 {
                     "name": "Light Yellow Transparent",
-                    "hex": "FFFFEC",
+                    "hex": "F6FB38",
                     "translucent": true
                 },
                 {
                     "name": "Natural Transparent",
-                    "hex": "DFDFD3",
+                    "hex": "FFFFFF",
                     "translucent": true
                 },
                 {
                     "name": "Prusa Orange Transparent",
-                    "hex": "FFF38A",
+                    "hex": "FF6600",
                     "translucent": true
                 },
                 {
                     "name": "Smoky Black Transparent",
-                    "hex": "ADADAD",
+                    "hex": "7B7B7B",
                     "translucent": true
                 }
             ]
