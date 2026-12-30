@@ -846,6 +846,44 @@
                     "hex": "00FDFF"
                 }
             ]
+        },
+        {
+            "name": "Marble {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 215,
+            "bed_temp": 25,
+            "colors": [
+                {
+                    "name": "Blue",
+                    "hex": "DEF5FC"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "F2E2F2"
+                },
+                {
+                    "name": "Purple",
+                    "hex": "CEC0E8"
+                },
+                {
+                    "name": "Slate Grey",
+                    "hex": "BAD5D7"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "F1E5B7"
+                }
+            ]
         }
     ]
 }
