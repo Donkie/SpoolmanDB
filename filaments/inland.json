@@ -74,6 +74,10 @@
                     "hex": "005AAD"
                 },
                 {
+                    "name": "Galaxy Green",
+                    "hex": "16513E"
+                },
+                {
                     "name": "Glass Light Blue",
                     "hex": "329EEC"
                 },
@@ -212,6 +216,120 @@
                 {
                     "name": "Yellow",
                     "hex": "FEDD00"
+                }
+            ]
+        },
+        {
+            "name": "{color_name}",
+            "material": "PLA+",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 215,
+            "bed_temp": 60,
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "2353af"
+                },
+                {
+                    "name": "Bone White",
+                    "hex": "e1d2b0"
+                },
+                {
+                    "name": "Brown",
+                    "hex": "9368e3"
+                },
+                {
+                    "name": "Dark Blue",
+                    "hex": "1b1d30"
+                },
+                {
+                    "name": "Gold",
+                    "hex": "deb75a"
+                },
+                {
+                    "name": "Gray",
+                    "hex": "727d86"
+                },
+                {
+                    "name": "Green",
+                    "hex": "14293a"
+                },
+                {
+                    "name": "Light Blue",
+                    "hex": "66def4"
+                },
+                {
+                    "name": "Luminous Blue",
+                    "hex": "c2ccc4"
+                },
+                {
+                    "name": "Luminous Green",
+                    "hex": "c2ccc4"
+                },
+                {
+                    "name": "Magenta",
+                    "hex": "DF3D59"
+                },
+                {
+                    "name": "Natural",
+                    "hex": "D3D1C4"
+                },
+                {
+                    "name": "Neon Green",
+                    "hex": "B0E97B"
+                },
+                {
+                    "name": "Olive Green",
+                    "hex": "49533F"
+                },
+                {
+                    "name": "Orange",
+                    "hex": "F0975D"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "F099B8"
+                },
+                {
+                    "name": "Purple",
+                    "hex": "9144B7"
+                },
+                {
+                    "name": "Raspberry Red",
+                    "hex": "DE3435"
+                },
+                {
+                    "name": "Red",
+                    "hex": "CF4C38"
+                },
+                {
+                    "name": "Silver",
+                    "hex": "AEB3AF"
+                },
+                {
+                    "name": "True Red",
+                    "hex": "B8272C"
+                },
+                {
+                    "name": "White",
+                    "hex": "FFFFFF"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "F8E24F"
                 }
             ]
         },
@@ -726,6 +844,66 @@
                 {
                     "name": "Winter",
                     "hex": "00FDFF"
+                }
+            ]
+        },
+        {
+            "name": "Marble {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 215,
+            "bed_temp": 25,
+            "colors": [
+                {
+                    "name": "Blue",
+                    "hex": "DEF5FC"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "F2E2F2"
+                },
+                {
+                    "name": "Purple",
+                    "hex": "CEC0E8"
+                },
+                {
+                    "name": "Slate Grey",
+                    "hex": "BAD5D7"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "F1E5B7"
+                }
+            ]
+        },
+        {
+            "name": "{color_name}",
+            "material": "TPU",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 150
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 215,
+            "bed_temp": 25,
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
                 }
             ]
         }
