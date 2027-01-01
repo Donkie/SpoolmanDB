@@ -257,7 +257,7 @@
             ]
         },
         {
-            "name": "PLA-HT {color_name}",
+            "name": "HT {color_name}",
             "material": "PLA",
             "density": 1.24,
             "weights": [
@@ -286,7 +286,7 @@
             ]
         },
         {
-            "name": "CF {color_name}",
+            "name": "{color_name}",
             "material": "PLA-CF",
             "density": 1.24,
             "weights": [
