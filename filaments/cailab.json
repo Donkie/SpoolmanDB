@@ -1,0 +1,289 @@
+{
+    "manufacturer": "CaiLab",
+    "filaments": [
+        {
+            "name": "Matte {color_name}",
+            "material": "PLA",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 169,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp_range": [
+                35,
+                55
+            ],
+            "finish": "matte",
+            "colors": [
+                {
+                    "name": "Ivory MT9003",
+                    "hex": "EFEFEB"
+                },
+                {
+                    "name": "Rose Quartz MT1404",
+                    "hex": "CAA699"
+                },
+                {
+                    "name": "Pudding Yellow MT2001",
+                    "hex": "D9B763"
+                },
+                {
+                    "name": "Latte MT2317",
+                    "hex": "B18A61"
+                },
+                {
+                    "name": "Robin's Egg Blue MT319",
+                    "hex": "6BB6A9"
+                },
+                {
+                    "name": "Beige MT4030",
+                    "hex": "E4C6A6"
+                },
+                {
+                    "name": "Hazy Blue MT6109",
+                    "hex": "6C7A87"
+                },
+                {
+                    "name": "Matcha Green MT7492",
+                    "hex": "ABB15A"
+                },
+                {
+                    "name": "Black MT419",
+                    "hex": "0E0E0E"
+                },
+                {
+                    "name": "Sakura Pink MT6050",
+                    "hex": "E6B8C7"
+                },
+                {
+                    "name": "Misty Lilac MT256",
+                    "hex": "C1AAC7"
+                },
+                {
+                    "name": "Muted Olive MT6178",
+                    "hex": "A6D7AF"
+                },
+                {
+                    "name": "Mulberry Red MT222",
+                    "hex": "692844"
+                },
+                {
+                    "name": "Dark Night Blue MT2165",
+                    "hex": "53677E"
+                },
+                {
+                    "name": "Cloud Dancer MT7527",
+                    "hex": "E6E8DB"
+                },
+                {
+                    "name": "Almond Yellow MT122",
+                    "hex": "EBD261"
+                },
+                {
+                    "name": "Lavender MT2645",
+                    "hex": "C3B5E6"
+                },
+                {
+                    "name": "Cement Gray MT428",
+                    "hex": "BBC2C8"
+                },
+                {
+                    "name": "Army Green MT2407",
+                    "hex": "90B38C"
+                },
+                {
+                    "name": "Encore Red MT7622",
+                    "hex": "852730"
+                },
+                {
+                    "name": "Light Brown MT4655",
+                    "hex": "DABC8F"
+                },
+                {
+                    "name": "Desert MT4249",
+                    "hex": "EFDDB6"
+                },
+                {
+                    "name": "Orange MT4012",
+                    "hex": "FF8F18"
+                },
+                {
+                    "name": "Ice Blue MT635",
+                    "hex": "AAEAEE"
+                }
+            ]
+        },
+        {
+            "name": "Bio {color_name}",
+            "material": "PLA+",
+            "density": 1.24,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 169,
+                    "spool_type": "plastic"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                190,
+                230
+            ],
+            "bed_temp_range": [
+                35,
+                55
+            ],
+            "colors": [
+                {
+                    "name": "Red AC199",
+                    "hex": "E63739"
+                },
+                {
+                    "name": "Begonia AC190",
+                    "hex": "E63739"
+                },
+                {
+                    "name": "Yellow AC107",
+                    "hex": "EBD21F"
+                },
+                {
+                    "name": "Orange AC021",
+                    "hex": "FF5F2C"
+                },
+                {
+                    "name": "Gray AC11",
+                    "hex": "494D50"
+                },
+                {
+                    "name": "Blue AC2145",
+                    "hex": "0B3D88"
+                },
+                {
+                    "name": "Magenta AC239",
+                    "hex": "DB3E97"
+                },
+                {
+                    "name": "Black AC419",
+                    "hex": "000000"
+                },
+                {
+                    "name": "Chocolate AC476",
+                    "hex": "4D3727"
+                },
+                {
+                    "name": "Light Blue AC635",
+                    "hex": "B0EDE8"
+                },
+                {
+                    "name": "Orange AC1655",
+                    "hex": "DF4701"
+                },
+                {
+                    "name": "Cyan AC2925",
+                    "hex": "2D8DD5"
+                },
+                {
+                    "name": "Peach Fuzz AC6023",
+                    "hex": "EBB285"
+                },
+                {
+                    "name": "Sakura Pink AC6050",
+                    "hex": "FED4E2"
+                },
+                {
+                    "name": "Hunter Green AC6060",
+                    "hex": "385247"
+                },
+                {
+                    "name": "Lime AC6192",
+                    "hex": "E0F037"
+                },
+                {
+                    "name": "Desert AC7501",
+                    "hex": "C4AF80"
+                },
+                {
+                    "name": "Lavender AC2725",
+                    "hex": "6458AA"
+                },
+                {
+                    "name": "Olive Green AC2306",
+                    "hex": "525625"
+                },
+                {
+                    "name": "Brown AC2317",
+                    "hex": "8F6844"
+                },
+                {
+                    "name": "Green AC2420",
+                    "hex": "01A62C"
+                },
+                {
+                    "name": "White AC9003",
+                    "hex": "F1F1F3"
+                },
+                {
+                    "name": "Violet AC266",
+                    "hex": "65298B"
+                },
+                {
+                    "name": "Army Green AC5753",
+                    "hex": "606E4C"
+                },
+                {
+                    "name": "Crimson AC1807",
+                    "hex": "64090C"
+                },
+                {
+                    "name": "Light Gray AC421",
+                    "hex": "90928F"
+                },
+                {
+                    "name": "Lilac AC2583",
+                    "hex": "A261C1"
+                },
+                {
+                    "name": "Mango Yellow AC2010",
+                    "hex": "FEB911"
+                },
+                {
+                    "name": "Old Glory Blue AC281",
+                    "hex": "37558A"
+                },
+                {
+                    "name": "Mustard Yellow AC115",
+                    "hex": "DDB926"
+                },
+                {
+                    "name": "Clear ACL",
+                    "hex": "CACACA",
+                    "translucent": true
+                },
+                {
+                    "name": "DARK BROWN AC7517",
+                    "hex": "80502A"
+                },
+                {
+                    "name": "Apricot AC7604",
+                    "hex": "D6BFB9"
+                },
+                {
+                    "name": "Ruby AC3517",
+                    "hex": "B50F21"
+                }
+            ]
+        }
+    ]
+}
